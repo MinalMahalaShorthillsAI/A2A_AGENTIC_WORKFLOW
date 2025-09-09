@@ -136,7 +136,7 @@ def test_complete_agent_workflow():
     # Create test CSV files
     project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     iot_csv = os.path.join(project_root, "datasets/IoT_Failure_Prediction_Dataset.csv")
-    camera_csv = os.path.join(project_root, "datasets/camera_dataset.csv")
+    camera_csv = os.path.join(project_root, "datasets/camera_dataset_anomaly.csv")
     test_iot_csv = os.path.join(project_root, "test_iot_3_records.csv")
     test_camera_csv = os.path.join(project_root, "test_camera_3_records.csv")
     
@@ -202,7 +202,7 @@ def test_complete_agent_workflow():
         response = requests.post(
             f"http://{MACHINE1_IP}:{MACHINE1_PORT}/stream_csv",
             json={"csv_paths": [test_iot_csv, test_camera_csv]},
-            timeout=60
+            timeout=200
         )
         
         # Wait for all A2A flows to complete

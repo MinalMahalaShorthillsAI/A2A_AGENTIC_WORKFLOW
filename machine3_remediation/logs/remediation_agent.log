@@ -1,0 +1,867 @@
+2025-09-08 12:49:23 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 12:49:23 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 12:49:23 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 12:49:23 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 12:49:23 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 12:49:23 | INFO     | remediation_agent | Remediation LlmAgent created following ADK A2A infrastructure patterns
+2025-09-08 12:49:23 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 12:49:23 | INFO     | remediation_agent | Tools available: 6
+2025-09-08 12:49:23 | INFO     | remediation_agent | A2A Sub-agents: 1 (diagnosis_agent) - ADK managed
+2025-09-08 12:49:23 | INFO     | remediation_agent | Input schema: defined for structured requests
+2025-09-08 12:49:23 | INFO     | remediation_agent | Description: Device-specific remediation agent for IoT devices and Camera systems with cost tracking and comprehe...
+2025-09-08 12:49:23 | INFO     | remediation_agent | A2A App created for Remediation Agent using to_a2a()
+2025-09-08 12:49:23 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 12:49:23 | INFO     | remediation_agent | Port: 8003
+2025-09-08 12:49:23 | INFO     | remediation_agent | Agent card URL fixed to: http://127.0.0.1:8003
+2025-09-08 12:49:23 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 12:49:23 | INFO     | remediation_agent | Tool call monitoring enabled for remediation flow tracking
+2025-09-08 12:49:23 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 12:49:23 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 12:49:23 | INFO     | remediation_agent | Port: 8003
+2025-09-08 12:49:23 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 12:52:44 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 12:52:44 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 12:52:44 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 12:52:44 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 12:52:44 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 12:52:44 | INFO     | remediation_agent | Remediation LlmAgent created following ADK A2A infrastructure patterns
+2025-09-08 12:52:44 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 12:52:44 | INFO     | remediation_agent | Tools available: 6
+2025-09-08 12:52:44 | INFO     | remediation_agent | A2A Sub-agents: 1 (diagnosis_agent) - ADK managed
+2025-09-08 12:52:44 | INFO     | remediation_agent | Input schema: defined for structured requests
+2025-09-08 12:52:44 | INFO     | remediation_agent | Description: Device-specific remediation agent for IoT devices and Camera systems with cost tracking and comprehe...
+2025-09-08 12:52:44 | INFO     | remediation_agent | A2A App created for Remediation Agent using to_a2a()
+2025-09-08 12:52:44 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 12:52:44 | INFO     | remediation_agent | Port: 8003
+2025-09-08 12:52:44 | INFO     | remediation_agent | Agent card URL fixed to: http://127.0.0.1:8003
+2025-09-08 12:52:44 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 12:52:44 | INFO     | remediation_agent | Tool call monitoring enabled for remediation flow tracking
+2025-09-08 12:52:44 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 12:52:44 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 12:52:44 | INFO     | remediation_agent | Port: 8003
+2025-09-08 12:52:44 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 12:52:55 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 12:52:55 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757316175_a7a74848 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 12:52:55 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757316175_a7a74848 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 12:53:09 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 12:53:09 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757316189_f819bbe0 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 12:53:09 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757316189_f819bbe0 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 12:53:09 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 12:53:09 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757316189_f8b60cdc | Input tokens (estimated): 1513
+2025-09-08 12:53:11 | INFO     | remediation_agent | TOOL_CALL_COUNT: 1
+2025-09-08 12:53:11 | INFO     | remediation_agent | MOCK: Restarting IoT system for device 1001
+2025-09-08 12:53:11 | INFO     | remediation_agent | TOOL_CALL_COUNT: 2
+2025-09-08 12:53:11 | INFO     | remediation_agent | MOCK: Adjusting IoT setting network_timeout to 1000ms for device 1001
+2025-09-08 12:53:13 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757316189_f8b60cdc | MODEL: gemini-1.5-pro | TOKENS: 1513→1 | COST: $0.001896 | SESSION_TOTAL: $0.001906
+2025-09-08 12:53:13 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757316189_f8b60cdc | Input: 1513 tokens ($0.001891) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 12:53:13 | INFO     | remediation_agent | Remediation tools executed: 2
+2025-09-08 12:53:13 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 12:53:13 | INFO     | remediation_agent | DEVICE_SPECIFIC_FLOW: Review logs above for IoT/Camera specific actions
+2025-09-08 12:53:13 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Agent 1 (completing circular flow)
+2025-09-08 13:01:35 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 13:01:35 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 13:01:35 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 13:01:35 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 13:01:35 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 13:01:35 | INFO     | remediation_agent | Remediation LlmAgent created following ADK A2A infrastructure patterns
+2025-09-08 13:01:35 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 13:01:35 | INFO     | remediation_agent | Tools available: 6
+2025-09-08 13:01:35 | INFO     | remediation_agent | A2A Sub-agents: 1 (diagnosis_agent) - ADK managed
+2025-09-08 13:01:35 | INFO     | remediation_agent | Input schema: defined for structured requests
+2025-09-08 13:01:35 | INFO     | remediation_agent | Description: Device-specific remediation agent for IoT devices and Camera systems with cost tracking and comprehe...
+2025-09-08 13:01:35 | INFO     | remediation_agent | A2A App created for Remediation Agent using to_a2a()
+2025-09-08 13:01:35 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 13:01:35 | INFO     | remediation_agent | Port: 8003
+2025-09-08 13:01:35 | INFO     | remediation_agent | Agent card URL fixed to: http://127.0.0.1:8003
+2025-09-08 13:01:35 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 13:01:35 | INFO     | remediation_agent | Tool call monitoring enabled for remediation flow tracking
+2025-09-08 13:01:35 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 13:01:35 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 13:01:35 | INFO     | remediation_agent | Port: 8003
+2025-09-08 13:01:35 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 13:01:56 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:01:56 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757316716_66370134 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 13:01:56 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757316716_66370134 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:02:14 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:02:14 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757316734_d985a170 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 13:02:14 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757316734_d985a170 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:02:14 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 13:02:14 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757316734_f4dceda9 | Input tokens (estimated): 1793
+2025-09-08 13:02:17 | INFO     | remediation_agent | TOOL_CALL_COUNT: 1
+2025-09-08 13:02:17 | INFO     | remediation_agent | MOCK: Restarting camera system for 1001
+2025-09-08 13:02:17 | INFO     | remediation_agent | TOOL_CALL_COUNT: 2
+2025-09-08 13:02:17 | INFO     | remediation_agent | MOCK: Adjusting camera focus to auto mode for 1001
+2025-09-08 13:02:18 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757316734_f4dceda9 | MODEL: gemini-1.5-pro | TOKENS: 1793→1 | COST: $0.002246 | SESSION_TOTAL: $0.002256
+2025-09-08 13:02:18 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757316734_f4dceda9 | Input: 1793 tokens ($0.002241) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:02:18 | INFO     | remediation_agent | Remediation tools executed: 2
+2025-09-08 13:02:18 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 13:02:18 | INFO     | remediation_agent | DEVICE_SPECIFIC_FLOW: Review logs above for IoT/Camera specific actions
+2025-09-08 13:02:18 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Agent 1 (completing circular flow)
+2025-09-08 13:24:11 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:24:11 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757318051_b175a653 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.002261
+2025-09-08 13:24:11 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757318051_b175a653 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:25:14 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:25:14 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757318114_8b4eef39 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.002266
+2025-09-08 13:25:14 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757318114_8b4eef39 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:26:42 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:26:42 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757318202_465f00bd | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.002271
+2025-09-08 13:26:42 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757318202_465f00bd | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:27:04 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 13:27:04 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757318224_4bdffa00 | Input tokens (estimated): 1939
+2025-09-08 13:27:06 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757318224_4bdffa00 | MODEL: gemini-1.5-pro | TOKENS: 1939→1 | COST: $0.002429 | SESSION_TOTAL: $0.004700
+2025-09-08 13:27:06 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757318224_4bdffa00 | Input: 1939 tokens ($0.002424) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:27:06 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and diagnosis input
+2025-09-08 13:38:37 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:38:37 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757318917_2fa26274 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.004705
+2025-09-08 13:38:37 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757318917_2fa26274 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:38:50 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 13:38:50 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757318930_615bf0f9 | Input tokens (estimated): 3278
+2025-09-08 13:38:53 | INFO     | remediation_agent | TOOL_CALL_COUNT: 1
+2025-09-08 13:38:53 | INFO     | remediation_agent | MOCK: Restarting camera system for Agfa ePhoto 1280
+2025-09-08 13:38:54 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757318930_615bf0f9 | MODEL: gemini-1.5-pro | TOKENS: 3278→1 | COST: $0.004103 | SESSION_TOTAL: $0.008808
+2025-09-08 13:38:54 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757318930_615bf0f9 | Input: 3278 tokens ($0.004098) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:38:54 | INFO     | remediation_agent | Remediation tools executed: 1
+2025-09-08 13:38:54 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 13:38:54 | INFO     | remediation_agent | DEVICE_SPECIFIC_FLOW: Review logs above for IoT/Camera specific actions
+2025-09-08 13:38:54 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Agent 1 (completing circular flow)
+2025-09-08 13:44:50 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:44:50 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757319290_e6274263 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.008813
+2025-09-08 13:44:50 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757319290_e6274263 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:53:45 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:53:45 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757319825_baebed85 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.008818
+2025-09-08 13:53:45 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757319825_baebed85 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:54:06 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 13:54:06 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757319846_47a71187 | Input tokens (estimated): 3404
+2025-09-08 13:54:09 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757319846_47a71187 | MODEL: gemini-1.5-pro | TOKENS: 3404→1 | COST: $0.004260 | SESSION_TOTAL: $0.013078
+2025-09-08 13:54:09 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757319846_47a71187 | Input: 3404 tokens ($0.004255) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:54:09 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and diagnosis input
+2025-09-08 13:55:49 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:55:49 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757319949_5cb60c84 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.013083
+2025-09-08 13:55:49 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757319949_5cb60c84 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:56:13 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 13:56:13 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757319973_7d423b0d | Input tokens (estimated): 3410
+2025-09-08 13:56:15 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757319973_7d423b0d | MODEL: gemini-1.5-pro | TOKENS: 3410→1 | COST: $0.004268 | SESSION_TOTAL: $0.017351
+2025-09-08 13:56:15 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757319973_7d423b0d | Input: 3410 tokens ($0.004263) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:56:15 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and diagnosis input
+2025-09-08 14:03:11 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:03:11 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757320391_8d8721bf | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.017356
+2025-09-08 14:03:11 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757320391_8d8721bf | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:07:43 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 14:07:43 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 14:07:43 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 14:07:43 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 14:07:43 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 14:07:43 | INFO     | remediation_agent | Remediation LlmAgent created following ADK A2A infrastructure patterns
+2025-09-08 14:07:43 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 14:07:43 | INFO     | remediation_agent | Tools available: 6
+2025-09-08 14:07:43 | INFO     | remediation_agent | A2A Sub-agents: 1 (diagnosis_agent) - ADK managed
+2025-09-08 14:07:43 | INFO     | remediation_agent | Input schema: defined for structured requests
+2025-09-08 14:07:43 | INFO     | remediation_agent | Description: Device-specific remediation agent for IoT devices and Camera systems with cost tracking and comprehe...
+2025-09-08 14:07:43 | INFO     | remediation_agent | A2A App created for Remediation Agent using to_a2a()
+2025-09-08 14:07:43 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 14:07:43 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:07:43 | INFO     | remediation_agent | Agent card URL fixed to: http://127.0.0.1:8003
+2025-09-08 14:07:43 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 14:07:43 | INFO     | remediation_agent | Tool call monitoring enabled for remediation flow tracking
+2025-09-08 14:07:43 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 14:07:43 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 14:07:43 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:07:43 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 14:08:00 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:08:00 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757320680_a37cc4e9 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:08:00 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757320680_a37cc4e9 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:11:58 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 14:11:58 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 14:11:58 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 14:11:58 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 14:11:58 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 14:11:58 | INFO     | remediation_agent | Remediation LlmAgent created following ADK A2A infrastructure patterns
+2025-09-08 14:11:58 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 14:11:58 | INFO     | remediation_agent | Tools available: 6
+2025-09-08 14:11:58 | INFO     | remediation_agent | A2A Sub-agents: 1 (diagnosis_agent) - ADK managed
+2025-09-08 14:11:58 | INFO     | remediation_agent | Input schema: defined for structured requests
+2025-09-08 14:11:58 | INFO     | remediation_agent | Description: Device-specific remediation agent for IoT devices and Camera systems with cost tracking and comprehe...
+2025-09-08 14:11:58 | INFO     | remediation_agent | A2A App created for Remediation Agent using to_a2a()
+2025-09-08 14:11:58 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 14:11:58 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:11:58 | INFO     | remediation_agent | Agent card URL fixed to: http://127.0.0.1:8003
+2025-09-08 14:11:58 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 14:11:58 | INFO     | remediation_agent | Tool call monitoring enabled for remediation flow tracking
+2025-09-08 14:11:58 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 14:11:58 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 14:11:58 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:11:58 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 14:15:47 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:15:47 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757321147_05c45580 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:15:47 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757321147_05c45580 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:16:31 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:16:31 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757321191_313dc4c4 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:16:31 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757321191_313dc4c4 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:27:41 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 14:27:41 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 14:27:41 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 14:27:41 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 14:27:41 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 14:27:41 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 14:27:41 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 14:27:41 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 14:27:41 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 14:27:41 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 14:27:41 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 14:27:41 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 14:27:41 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 14:27:41 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 14:27:41 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:27:41 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 14:27:41 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 14:27:41 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 14:27:41 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 14:27:41 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 14:27:41 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:27:41 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 14:27:47 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:27:47 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757321867_777e2508 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:27:47 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757321867_777e2508 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:28:22 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:28:22 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757321902_ef097706 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:28:22 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757321902_ef097706 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:28:29 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:28:29 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757321909_c7eea1d6 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000015
+2025-09-08 14:28:29 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757321909_c7eea1d6 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:28:50 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:28:50 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757321930_50624470 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000020
+2025-09-08 14:28:50 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757321930_50624470 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:38:04 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:38:04 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757322484_96af1ee9 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000025
+2025-09-08 14:38:04 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757322484_96af1ee9 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:41:42 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 14:41:42 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 14:41:42 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 14:41:42 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 14:41:42 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 14:41:42 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 14:41:42 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 14:41:42 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 14:41:42 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 14:41:42 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 14:41:42 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 14:41:42 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 14:41:42 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 14:41:42 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 14:41:42 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:41:42 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 14:41:42 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 14:41:42 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 14:41:42 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 14:41:42 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 14:41:42 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:41:42 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 14:41:55 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:41:55 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757322715_e7c3b9f7 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:41:55 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757322715_e7c3b9f7 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:42:16 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:42:16 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757322736_8d807c18 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:42:16 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757322736_8d807c18 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:42:16 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 14:42:16 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757322736_dc2aaf33 | Input tokens (estimated): 2625
+2025-09-08 14:42:22 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-08 14:42:22 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-08 14:42:22 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-08 14:42:22 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-08 14:42:22 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-08 14:42:22 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-08 14:42:22 | INFO     | remediation_agent | MOCK: Validating camera specifications for Agfa ePhoto CL18
+2025-09-08 14:42:24 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757322736_dc2aaf33 | MODEL: gemini-1.5-pro | TOKENS: 2625→1 | COST: $0.003286 | SESSION_TOTAL: $0.003296
+2025-09-08 14:42:24 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757322736_dc2aaf33 | Input: 2625 tokens ($0.003281) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:42:24 | INFO     | remediation_agent | Remediation tools executed: 7
+2025-09-08 14:42:24 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 14:42:24 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 14:42:24 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-08 14:45:11 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:45:11 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757322911_4a93f6d1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.003301
+2025-09-08 14:45:11 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757322911_4a93f6d1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:46:36 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:46:36 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757322996_851cf0c0 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.003306
+2025-09-08 14:46:36 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757322996_851cf0c0 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:47:54 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:47:54 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323074_007e8b1b | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.003311
+2025-09-08 14:47:54 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323074_007e8b1b | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:48:52 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:48:52 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323132_6586926e | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.003316
+2025-09-08 14:48:52 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323132_6586926e | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:49:07 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:49:07 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323147_522c3e56 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.003321
+2025-09-08 14:49:07 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323147_522c3e56 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:49:07 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 14:49:07 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757323147_89d82377 | Input tokens (estimated): 2601
+2025-09-08 14:49:12 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-08 14:49:12 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-08 14:49:12 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-08 14:49:12 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-08 14:49:12 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-08 14:49:12 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-08 14:49:19 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323147_89d82377 | MODEL: gemini-1.5-pro | TOKENS: 2601→1 | COST: $0.003256 | SESSION_TOTAL: $0.006577
+2025-09-08 14:49:19 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323147_89d82377 | Input: 2601 tokens ($0.003251) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:49:19 | INFO     | remediation_agent | Remediation tools executed: 6
+2025-09-08 14:49:19 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 14:49:19 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 14:49:19 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-08 14:50:54 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 14:50:54 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 14:50:54 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 14:50:54 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 14:50:54 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 14:50:54 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 14:50:54 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 14:50:54 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 14:50:54 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 14:50:54 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 14:50:54 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 14:50:54 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 14:50:54 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 14:50:54 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 14:50:54 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:50:54 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 14:50:54 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 14:50:54 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 14:50:54 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 14:50:54 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 14:50:54 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:50:54 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 14:51:45 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:51:45 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323305_fe597352 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:51:45 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323305_fe597352 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:53:52 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:53:52 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323432_b846e9b2 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:53:52 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323432_b846e9b2 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:56:16 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 14:56:16 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 14:56:16 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 14:56:16 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 14:56:16 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 14:56:16 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 14:56:16 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 14:56:16 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 14:56:16 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 14:56:16 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 14:56:16 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 14:56:16 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 14:56:16 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 14:56:16 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 14:56:16 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:56:16 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 14:56:16 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 14:56:16 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 14:56:16 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 14:56:16 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 14:56:16 | INFO     | remediation_agent | Port: 8003
+2025-09-08 14:56:16 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 14:56:20 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:56:20 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323580_7cfc80ad | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:56:20 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323580_7cfc80ad | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:00:48 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 15:00:48 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 15:00:48 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 15:00:48 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 15:00:48 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 15:00:48 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 15:00:48 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 15:00:48 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 15:00:48 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 15:00:48 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 15:00:48 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 15:00:48 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 15:00:48 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 15:00:48 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 15:00:48 | INFO     | remediation_agent | Port: 8003
+2025-09-08 15:00:48 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 15:00:48 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 15:00:48 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 15:00:48 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 15:00:48 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 15:00:48 | INFO     | remediation_agent | Port: 8003
+2025-09-08 15:00:48 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 15:01:30 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:01:30 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323890_ccaad60c | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 15:01:30 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323890_ccaad60c | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:01:48 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:01:48 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323908_ca7c8750 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 15:01:48 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323908_ca7c8750 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:01:48 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 15:01:48 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757323908_0b097c5e | Input tokens (estimated): 2578
+2025-09-08 15:01:54 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-08 15:01:54 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-08 15:01:54 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-08 15:01:54 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-08 15:01:54 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-08 15:01:54 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-08 15:01:54 | INFO     | remediation_agent | MOCK: Validating camera specifications for Agfa ePhoto CL18
+2025-09-08 15:01:56 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757323908_0b097c5e | MODEL: gemini-1.5-pro | TOKENS: 2578→1 | COST: $0.003227 | SESSION_TOTAL: $0.003237
+2025-09-08 15:01:56 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757323908_0b097c5e | Input: 2578 tokens ($0.003222) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:01:56 | INFO     | remediation_agent | Remediation tools executed: 7
+2025-09-08 15:01:56 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 15:01:56 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 15:01:56 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-08 15:37:11 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 15:37:11 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 15:37:11 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 15:37:11 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 15:37:11 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 15:37:11 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 15:37:11 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 15:37:11 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 15:37:11 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 15:37:11 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 15:37:11 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 15:37:11 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 15:37:11 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 15:37:11 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 15:37:11 | INFO     | remediation_agent | Port: 8003
+2025-09-08 15:37:11 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 15:37:11 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 15:37:11 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 15:37:11 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 15:37:11 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 15:37:11 | INFO     | remediation_agent | Port: 8003
+2025-09-08 15:37:11 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 15:37:25 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:25 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326045_ded8c99b | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 15:37:25 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326045_ded8c99b | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:34 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:34 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326054_3285fe8f | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 15:37:34 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326054_3285fe8f | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:41 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:41 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326061_66dede43 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000015
+2025-09-08 15:37:41 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326061_66dede43 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:54 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:54 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326074_5ae568aa | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000020
+2025-09-08 15:37:54 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326074_5ae568aa | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:54 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 15:37:54 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757326074_ec4ffde3 | Input tokens (estimated): 2596
+2025-09-08 15:37:57 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326074_ec4ffde3 | MODEL: gemini-1.5-pro | TOKENS: 2596→1 | COST: $0.003250 | SESSION_TOTAL: $0.003270
+2025-09-08 15:37:57 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326074_ec4ffde3 | Input: 2596 tokens ($0.003245) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:57 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 15:38:05 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 15:38:05 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757326085_8e6d34d4 | Input tokens (estimated): 2602
+2025-09-08 15:38:11 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-08 15:38:11 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-08 15:38:11 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-08 15:38:11 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-08 15:38:11 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-08 15:38:11 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-08 15:38:17 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326085_8e6d34d4 | MODEL: gemini-1.5-pro | TOKENS: 2602→1 | COST: $0.003257 | SESSION_TOTAL: $0.006527
+2025-09-08 15:38:17 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326085_8e6d34d4 | Input: 2602 tokens ($0.003252) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:38:17 | INFO     | remediation_agent | Remediation tools executed: 6
+2025-09-08 15:38:17 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 15:38:17 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 15:38:17 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-08 15:39:55 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:39:55 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326195_63e44921 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.006532
+2025-09-08 15:39:55 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326195_63e44921 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:40:07 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 15:40:07 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757326207_451037e3 | Input tokens (estimated): 2492
+2025-09-08 15:40:09 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326207_451037e3 | MODEL: gemini-1.5-pro | TOKENS: 2492→1 | COST: $0.003120 | SESSION_TOTAL: $0.009652
+2025-09-08 15:40:09 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326207_451037e3 | Input: 2492 tokens ($0.003115) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:40:09 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 15:41:09 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:41:09 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326269_ec1f77d2 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.009657
+2025-09-08 15:41:09 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326269_ec1f77d2 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:41:23 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:41:23 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326283_26df8f0f | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.009662
+2025-09-08 15:41:23 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326283_26df8f0f | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:41:23 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 15:41:23 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757326283_fbae5d4a | Input tokens (estimated): 2582
+2025-09-08 15:41:24 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326283_fbae5d4a | MODEL: gemini-1.5-pro | TOKENS: 2582→1 | COST: $0.003232 | SESSION_TOTAL: $0.012894
+2025-09-08 15:41:24 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326283_fbae5d4a | Input: 2582 tokens ($0.003227) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:41:24 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 15:41:31 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 15:41:31 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757326291_ccdf62cc | Input tokens (estimated): 2697
+2025-09-08 15:41:33 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326291_ccdf62cc | MODEL: gemini-1.5-pro | TOKENS: 2697→1 | COST: $0.003376 | SESSION_TOTAL: $0.016270
+2025-09-08 15:41:33 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326291_ccdf62cc | Input: 2697 tokens ($0.003371) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:41:33 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 15:43:35 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 15:43:35 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 15:43:35 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 15:43:35 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 15:43:35 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 15:43:35 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 15:43:35 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 15:43:35 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 15:43:35 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 15:43:35 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 15:43:35 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 15:43:35 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 15:43:35 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 15:43:35 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 15:43:35 | INFO     | remediation_agent | Port: 8003
+2025-09-08 15:43:35 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 15:43:35 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 15:43:35 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 15:43:35 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 15:43:35 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 15:43:35 | INFO     | remediation_agent | Port: 8003
+2025-09-08 15:43:35 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 15:43:37 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:43:37 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326417_6a75e7db | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 15:43:37 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326417_6a75e7db | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:43:52 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 15:43:52 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757326432_3b05f567 | Input tokens (estimated): 2566
+2025-09-08 15:43:56 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757326432_3b05f567 | MODEL: gemini-1.5-pro | TOKENS: 2566→1 | COST: $0.003212 | SESSION_TOTAL: $0.003217
+2025-09-08 15:43:56 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757326432_3b05f567 | Input: 2566 tokens ($0.003207) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:43:56 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 16:45:23 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 16:45:23 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 16:45:23 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 16:45:23 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 16:45:23 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 16:45:23 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 16:45:23 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 16:45:23 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 16:45:23 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 16:45:23 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 16:45:23 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 16:45:23 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 16:45:23 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 16:45:23 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 16:45:23 | INFO     | remediation_agent | Port: 8003
+2025-09-08 16:45:23 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 16:45:23 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 16:45:23 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 16:45:23 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 16:45:23 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 16:45:23 | INFO     | remediation_agent | Port: 8003
+2025-09-08 16:45:23 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 16:45:29 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:45:29 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330129_4dc50407 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 16:45:29 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330129_4dc50407 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:45:47 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:45:47 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330147_c7cae194 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 16:45:47 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330147_c7cae194 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:45:47 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 16:45:47 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757330147_5cd1e8a0 | Input tokens (estimated): 2520
+2025-09-08 16:45:50 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330147_5cd1e8a0 | MODEL: gemini-1.5-pro | TOKENS: 2520→1 | COST: $0.003155 | SESSION_TOTAL: $0.003165
+2025-09-08 16:45:50 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330147_5cd1e8a0 | Input: 2520 tokens ($0.003150) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:45:50 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 16:47:31 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:47:31 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330251_330963d1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.003170
+2025-09-08 16:47:31 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330251_330963d1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:37 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 16:47:37 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757330257_76a40153 | Input tokens (estimated): 2423
+2025-09-08 16:47:39 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330257_76a40153 | MODEL: gemini-1.5-pro | TOKENS: 2423→1 | COST: $0.003034 | SESSION_TOTAL: $0.006204
+2025-09-08 16:47:39 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330257_76a40153 | Input: 2423 tokens ($0.003029) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:39 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 16:47:46 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 16:47:46 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757330266_98facace | Input tokens (estimated): 2520
+2025-09-08 16:47:51 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 16:47:51 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757330271_5638983c | Input tokens (estimated): 2889
+2025-09-08 16:47:54 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330271_5638983c | MODEL: gemini-1.5-pro | TOKENS: 2889→1 | COST: $0.003616 | SESSION_TOTAL: $0.009820
+2025-09-08 16:47:54 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330271_5638983c | Input: 2889 tokens ($0.003611) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:54 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 16:47:54 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330266_98facace | MODEL: gemini-1.5-pro | TOKENS: 2520→1 | COST: $0.003155 | SESSION_TOTAL: $0.012975
+2025-09-08 16:47:54 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330266_98facace | Input: 2520 tokens ($0.003150) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:54 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 16:48:01 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 16:48:01 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757330281_b8f327fc | Input tokens (estimated): 2629
+2025-09-08 16:48:04 | INFO     | remediation_agent | MOCK: Correcting camera data field Max resolution for Agfa ePhoto CL18
+2025-09-08 16:48:04 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-08 16:48:04 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-08 16:48:04 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-08 16:48:04 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-08 16:48:04 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-08 16:48:04 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-08 16:48:06 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330281_b8f327fc | MODEL: gemini-1.5-pro | TOKENS: 2629→1 | COST: $0.003291 | SESSION_TOTAL: $0.016266
+2025-09-08 16:48:06 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330281_b8f327fc | Input: 2629 tokens ($0.003286) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:48:06 | INFO     | remediation_agent | Remediation tools executed: 7
+2025-09-08 16:48:06 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 16:48:06 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 16:48:06 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-08 16:48:43 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:48:43 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330323_0a45420f | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.016271
+2025-09-08 16:48:43 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330323_0a45420f | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:48:55 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 16:48:55 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757330335_5b53a4de | Input tokens (estimated): 2508
+2025-09-08 16:48:57 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330335_5b53a4de | MODEL: gemini-1.5-pro | TOKENS: 2508→1 | COST: $0.003140 | SESSION_TOTAL: $0.019411
+2025-09-08 16:48:57 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330335_5b53a4de | Input: 2508 tokens ($0.003135) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:48:57 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 16:49:05 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 16:49:05 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757330345_11da4256 | Input tokens (estimated): 2724
+2025-09-08 16:49:07 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757330345_11da4256 | MODEL: gemini-1.5-pro | TOKENS: 2724→1 | COST: $0.003410 | SESSION_TOTAL: $0.022821
+2025-09-08 16:49:07 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757330345_11da4256 | Input: 2724 tokens ($0.003405) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:49:07 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:38:43 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 18:38:43 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 18:38:43 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 18:38:43 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 18:38:43 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 18:38:43 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 18:38:43 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 18:38:43 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 18:38:43 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 18:38:43 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 18:38:43 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 18:38:43 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 18:38:43 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 18:38:43 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 18:38:43 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:38:43 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 18:38:43 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 18:38:43 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 18:38:43 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 18:38:43 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 18:38:43 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:38:43 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 18:38:52 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:38:52 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757336932_9c95f1a5 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:38:52 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757336932_9c95f1a5 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:04 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:40:04 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337004_9d92d69a | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 18:40:04 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337004_9d92d69a | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:18 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:40:18 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337018_f9a55352 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000015
+2025-09-08 18:40:18 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337018_f9a55352 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:18 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:40:18 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337018_ba86a8a6 | Input tokens (estimated): 2448
+2025-09-08 18:40:20 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337018_ba86a8a6 | MODEL: gemini-1.5-pro | TOKENS: 2448→1 | COST: $0.003065 | SESSION_TOTAL: $0.003080
+2025-09-08 18:40:20 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337018_ba86a8a6 | Input: 2448 tokens ($0.003060) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:20 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:41:51 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 18:41:51 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 18:41:51 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 18:41:51 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 18:41:51 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 18:41:51 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 18:41:51 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 18:41:51 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 18:41:51 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 18:41:51 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 18:41:51 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 18:41:51 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 18:41:51 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 18:41:51 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 18:41:51 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:41:51 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 18:41:51 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 18:41:51 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 18:41:51 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 18:41:51 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 18:41:51 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:41:51 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 18:41:54 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:41:54 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337114_a6237e75 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:41:54 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337114_a6237e75 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:41:59 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:41:59 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337119_9bb0315c | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 18:41:59 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337119_9bb0315c | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:41:59 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:41:59 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337119_49b67692 | Input tokens (estimated): 2445
+2025-09-08 18:42:01 | INFO     | remediation_agent | MOCK: Correcting camera data field Max resolution for Agfa ePhoto 1280
+2025-09-08 18:42:01 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto 1280
+2025-09-08 18:42:07 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337119_49b67692 | MODEL: gemini-1.5-pro | TOKENS: 2445→1 | COST: $0.003061 | SESSION_TOTAL: $0.003071
+2025-09-08 18:42:07 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337119_49b67692 | Input: 2445 tokens ($0.003056) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:42:07 | INFO     | remediation_agent | Remediation tools executed: 2
+2025-09-08 18:42:07 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 18:42:07 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 18:42:07 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-08 18:42:13 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:42:13 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337133_9eedc351 | Input tokens (estimated): 2514
+2025-09-08 18:42:16 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337133_9eedc351 | MODEL: gemini-1.5-pro | TOKENS: 2514→1 | COST: $0.003147 | SESSION_TOTAL: $0.006218
+2025-09-08 18:42:16 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337133_9eedc351 | Input: 2514 tokens ($0.003142) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:42:16 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:42:24 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:42:24 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337144_1c87989b | Input tokens (estimated): 2629
+2025-09-08 18:42:31 | INFO     | remediation_agent | MOCK: Correcting camera data field Max resolution for Agfa ePhoto CL18
+2025-09-08 18:42:31 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-08 18:42:31 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-08 18:42:31 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-08 18:42:31 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-08 18:42:31 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-08 18:42:31 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-08 18:42:33 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337144_1c87989b | MODEL: gemini-1.5-pro | TOKENS: 2629→1 | COST: $0.003291 | SESSION_TOTAL: $0.009509
+2025-09-08 18:42:33 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337144_1c87989b | Input: 2629 tokens ($0.003286) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:42:33 | INFO     | remediation_agent | Remediation tools executed: 7
+2025-09-08 18:42:33 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 18:42:33 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 18:42:33 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-08 18:43:43 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:43:43 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337223_454bc69f | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.009514
+2025-09-08 18:43:43 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337223_454bc69f | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:44:02 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:44:02 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337242_7dbc6721 | Input tokens (estimated): 2619
+2025-09-08 18:44:05 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337242_7dbc6721 | MODEL: gemini-1.5-pro | TOKENS: 2619→1 | COST: $0.003279 | SESSION_TOTAL: $0.012793
+2025-09-08 18:44:05 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337242_7dbc6721 | Input: 2619 tokens ($0.003274) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:44:05 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:44:15 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:44:15 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337255_638025a3 | Input tokens (estimated): 2563
+2025-09-08 18:44:20 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337255_638025a3 | MODEL: gemini-1.5-pro | TOKENS: 2563→1 | COST: $0.003209 | SESSION_TOTAL: $0.016002
+2025-09-08 18:44:20 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337255_638025a3 | Input: 2563 tokens ($0.003204) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:44:20 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:45:49 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 18:45:49 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 18:45:49 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 18:45:49 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 18:45:49 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 18:45:49 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 18:45:49 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 18:45:49 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 18:45:49 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 18:45:49 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 18:45:49 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 18:45:49 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 18:45:49 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 18:45:49 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 18:45:49 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:45:49 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 18:45:49 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 18:45:49 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 18:45:49 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 18:45:49 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 18:45:49 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:45:49 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 18:45:58 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:45:58 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337358_90268e09 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:45:58 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337358_90268e09 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:46:59 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:46:59 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337419_9f9c3b93 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 18:46:59 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337419_9f9c3b93 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:07 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:47:07 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337427_78696cc1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000015
+2025-09-08 18:47:07 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337427_78696cc1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:07 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:47:07 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337427_a066b77b | Input tokens (estimated): 2407
+2025-09-08 18:47:11 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337427_a066b77b | MODEL: gemini-1.5-pro | TOKENS: 2407→1 | COST: $0.003014 | SESSION_TOTAL: $0.003029
+2025-09-08 18:47:11 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337427_a066b77b | Input: 2407 tokens ($0.003009) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:11 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:47:20 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:47:20 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337440_598fc3e3 | Input tokens (estimated): 2534
+2025-09-08 18:47:23 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337440_598fc3e3 | MODEL: gemini-1.5-pro | TOKENS: 2534→1 | COST: $0.003172 | SESSION_TOTAL: $0.006201
+2025-09-08 18:47:23 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337440_598fc3e3 | Input: 2534 tokens ($0.003167) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:23 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:48:36 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:48:36 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337516_ca8aa8b1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.006206
+2025-09-08 18:48:36 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337516_ca8aa8b1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:48:53 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:48:53 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337533_5fe9f1f7 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.006211
+2025-09-08 18:48:53 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337533_5fe9f1f7 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:48:53 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:48:53 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337533_91b6d51d | Input tokens (estimated): 2464
+2025-09-08 18:48:55 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337533_91b6d51d | MODEL: gemini-1.5-pro | TOKENS: 2464→1 | COST: $0.003085 | SESSION_TOTAL: $0.009296
+2025-09-08 18:48:55 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337533_91b6d51d | Input: 2464 tokens ($0.003080) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:48:55 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:50:19 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-08 18:50:19 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-08 18:50:19 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-08 18:50:19 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-08 18:50:19 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-08 18:50:19 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-08 18:50:19 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-08 18:50:19 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-08 18:50:19 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-08 18:50:19 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-08 18:50:19 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-08 18:50:19 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-08 18:50:19 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-08 18:50:19 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-08 18:50:19 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:50:19 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-08 18:50:19 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-08 18:50:19 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-08 18:50:19 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-08 18:50:19 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-08 18:50:19 | INFO     | remediation_agent | Port: 8003
+2025-09-08 18:50:19 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-08 18:50:21 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:50:21 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337621_f20fc23a | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:50:21 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337621_f20fc23a | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:31 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:50:31 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337631_98ae38fa | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 18:50:31 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337631_98ae38fa | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:31 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:50:31 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337631_c185b374 | Input tokens (estimated): 2519
+2025-09-08 18:50:32 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337631_c185b374 | MODEL: gemini-1.5-pro | TOKENS: 2519→1 | COST: $0.003154 | SESSION_TOTAL: $0.003164
+2025-09-08 18:50:32 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337631_c185b374 | Input: 2519 tokens ($0.003149) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:32 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-08 18:50:38 | INFO     | remediation_agent | HTTP POST /
+2025-09-08 18:50:38 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757337638_e8733da3 | Input tokens (estimated): 2484
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Correcting camera data field Max resolution for Agfa ePhoto CL18
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-08 18:50:43 | INFO     | remediation_agent | MOCK: Validating camera specifications for Agfa ePhoto CL18
+2025-09-08 18:50:49 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757337638_e8733da3 | MODEL: gemini-1.5-pro | TOKENS: 2484→1 | COST: $0.003110 | SESSION_TOTAL: $0.006274
+2025-09-08 18:50:49 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757337638_e8733da3 | Input: 2484 tokens ($0.003105) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:49 | INFO     | remediation_agent | Remediation tools executed: 8
+2025-09-08 18:50:49 | INFO     | remediation_agent | REMEDIATION CONFIRMATION: Should be sent back to Machine 1
+2025-09-08 18:50:49 | INFO     | remediation_agent | CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions
+2025-09-08 18:50:49 | INFO     | remediation_agent | A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)
+2025-09-09 10:58:05 | INFO     | remediation_agent | Remediation Agent logger configured
+2025-09-09 10:58:05 | INFO     | remediation_agent | Gemini API client configured successfully
+2025-09-09 10:58:05 | INFO     | remediation_agent | Gemini model created: gemini-1.5-pro
+2025-09-09 10:58:05 | INFO     | remediation_agent | RemoteA2aAgent configured for log_analysis_agent at 127.0.0.1:8000
+2025-09-09 10:58:05 | INFO     | remediation_agent | Cost tracker initialized for remediation_agent
+2025-09-09 10:58:05 | INFO     | remediation_agent | Camera Remediation Implementation Agent with Tools created
+2025-09-09 10:58:05 | INFO     | remediation_agent | Model: gemini-1.5-pro
+2025-09-09 10:58:05 | INFO     | remediation_agent | Tools available: 5 (camera remediation)
+2025-09-09 10:58:05 | INFO     | remediation_agent | Tool names: ['restart_camera_system', 'adjust_camera_brightness', 'adjust_camera_focus', 'correct_camera_data', 'validate_camera_specifications']
+2025-09-09 10:58:05 | INFO     | remediation_agent | A2A Sub-agents: 1 (log_analysis_agent) - ADK managed
+2025-09-09 10:58:05 | INFO     | remediation_agent | Input schema: defined for camera remediation requests
+2025-09-09 10:58:05 | INFO     | remediation_agent | Description: Camera remediation implementation with tools
+2025-09-09 10:58:05 | INFO     | remediation_agent | A2A App created for Camera Remediation Agent using to_a2a()
+2025-09-09 10:58:05 | INFO     | remediation_agent | Agent: remediation_agent
+2025-09-09 10:58:05 | INFO     | remediation_agent | Port: 8003
+2025-09-09 10:58:05 | INFO     | remediation_agent | Agent card URL: http://127.0.0.1:8003
+2025-09-09 10:58:05 | INFO     | remediation_agent | Cost tracking middleware enabled for all requests
+2025-09-09 10:58:05 | INFO     | remediation_agent | Camera remediation tool monitoring enabled
+2025-09-09 10:58:05 | INFO     | remediation_agent | Starting Remediation A2A Server...
+2025-09-09 10:58:05 | INFO     | remediation_agent | Host: 127.0.0.1
+2025-09-09 10:58:05 | INFO     | remediation_agent | Port: 8003
+2025-09-09 10:58:05 | INFO     | remediation_agent | Agent Card URL: http://127.0.0.1:8003/.well-known/agent-card.json
+2025-09-09 10:58:08 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-09 10:58:08 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757395688_fde1b88a | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-09 10:58:08 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757395688_fde1b88a | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:27 | INFO     | remediation_agent | HTTP GET /.well-known/agent-card.json
+2025-09-09 10:58:27 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757395707_888afa3c | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-09 10:58:27 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757395707_888afa3c | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:27 | INFO     | remediation_agent | HTTP POST /
+2025-09-09 10:58:27 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757395707_ee3d68e6 | Input tokens (estimated): 2504
+2025-09-09 10:58:33 | INFO     | remediation_agent | MOCK: Correcting camera data field Max resolution for Agfa ePhoto 1680
+2025-09-09 10:58:33 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto 1680
+2025-09-09 10:58:50 | INFO     | remediation_agent | HTTP POST /
+2025-09-09 10:58:50 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757395730_562c80aa | Input tokens (estimated): 3093
+2025-09-09 10:58:56 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757395730_562c80aa | MODEL: gemini-1.5-pro | TOKENS: 3093→1 | COST: $0.003871 | SESSION_TOTAL: $0.003881
+2025-09-09 10:58:56 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757395730_562c80aa | Input: 3093 tokens ($0.003866) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:56 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-09 10:58:56 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757395707_ee3d68e6 | MODEL: gemini-1.5-pro | TOKENS: 2504→1 | COST: $0.003135 | SESSION_TOTAL: $0.007016
+2025-09-09 10:58:56 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757395707_ee3d68e6 | Input: 2504 tokens ($0.003130) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:56 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-09 10:59:15 | INFO     | remediation_agent | HTTP POST /
+2025-09-09 10:59:15 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757395755_1abbb5b1 | Input tokens (estimated): 2447
+2025-09-09 10:59:24 | INFO     | remediation_agent | MOCK: Correcting camera data field Max resolution for Agfa ePhoto CL18
+2025-09-09 10:59:24 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-09 10:59:24 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-09 10:59:24 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-09 10:59:24 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-09 10:59:24 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-09 10:59:24 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-09 10:59:34 | INFO     | remediation_agent | HTTP POST /
+2025-09-09 10:59:34 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757395774_878f10b6 | Input tokens (estimated): 3813
+2025-09-09 10:59:39 | INFO     | remediation_agent | MOCK: Correcting camera data field Max resolution for Agfa ePhoto CL18
+2025-09-09 10:59:39 | INFO     | remediation_agent | MOCK: Correcting camera data field Low resolution for Agfa ePhoto CL18
+2025-09-09 10:59:39 | INFO     | remediation_agent | MOCK: Correcting camera data field Effective pixels for Agfa ePhoto CL18
+2025-09-09 10:59:39 | INFO     | remediation_agent | MOCK: Correcting camera data field Normal focus range for Agfa ePhoto CL18
+2025-09-09 10:59:39 | INFO     | remediation_agent | MOCK: Correcting camera data field Macro focus range for Agfa ePhoto CL18
+2025-09-09 10:59:39 | INFO     | remediation_agent | MOCK: Correcting camera data field Weight (inc. batteries) for Agfa ePhoto CL18
+2025-09-09 10:59:39 | INFO     | remediation_agent | MOCK: Correcting camera data field Dimensions for Agfa ePhoto CL18
+2025-09-09 10:59:45 | INFO     | remediation_agent | HTTP POST /
+2025-09-09 10:59:45 | INFO     | remediation_agent | COST_START | Transaction: remediation_agent_1757395785_92c70422 | Input tokens (estimated): 5074
+2025-09-09 10:59:49 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757395785_92c70422 | MODEL: gemini-1.5-pro | TOKENS: 5074→1 | COST: $0.006347 | SESSION_TOTAL: $0.013363
+2025-09-09 10:59:49 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757395785_92c70422 | Input: 5074 tokens ($0.006343) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:59:49 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-09 10:59:49 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757395774_878f10b6 | MODEL: gemini-1.5-pro | TOKENS: 3813→1 | COST: $0.004771 | SESSION_TOTAL: $0.018134
+2025-09-09 10:59:49 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757395774_878f10b6 | Input: 3813 tokens ($0.004766) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:59:49 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input
+2025-09-09 10:59:49 | INFO     | remediation_agent | COST_TRACKING | remediation_agent | TXN: remediation_agent_1757395755_1abbb5b1 | MODEL: gemini-1.5-pro | TOKENS: 2447→1 | COST: $0.003064 | SESSION_TOTAL: $0.021198
+2025-09-09 10:59:49 | INFO     | remediation_agent | COST_BREAKDOWN | remediation_agent_1757395755_1abbb5b1 | Input: 2447 tokens ($0.003059) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:59:49 | WARNING  | remediation_agent | No remediation tools called - check LLM instructions and remediation plan input

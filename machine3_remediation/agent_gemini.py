@@ -25,59 +25,40 @@ def setup_gemini_client():
     logger.info("Gemini API client configured successfully")
     return api_key
 
-def create_remediation_agent(): # Renamed function
-    """Create and configure the Remediation Agent following ADK LlmAgent patterns"""
+def create_remediation_agent():
+    """Create and configure the Camera Remediation Agent with tools"""
     try:
         api_key = setup_gemini_client()
         
         model = Gemini(model_name="gemini-1.5-pro")
         logger.info("Gemini model created: gemini-1.5-pro")
         
-        class RemediationInput(BaseModel): # Renamed class
-            """Input schema for device-specific remediation requests"""
-            diagnosis_report: str = Field(description="Complete diagnosis report from Agent2 containing device analysis and recommendations")
-            device_type: Optional[Literal["IoT", "Camera", "Unknown"]] = Field(
-                description="Type of device requiring remediation (IoT or Camera)"
-            )
-            device_id: Optional[str] = Field(description="Device ID or equipment identifier")
+        class RemediationInput(BaseModel):
+            """Input schema for camera remediation implementation"""
+            remediation_plan: str = Field(description="Remediation actions from Machine 2")
+            camera_model: Optional[str] = Field(description="Camera model identifier")
             severity: Optional[Literal["LOW", "MEDIUM", "HIGH", "CRITICAL"]] = Field(
-                description="Severity level from diagnosis report"
+                description="Severity level from previous analysis"
             )
-            recommended_actions: Optional[str] = Field(description="Specific remediation actions recommended by Agent2")
         
-        enhanced_instruction = """# Device-Specific Remediation Agent - ADK A2A Infrastructure Pattern
+        enhanced_instruction = """You are a camera remediation implementation agent that receives remediation plans from Machine 2.
 
-            You are a specialized Remediation Agent that performs device-specific remediation actions for IoT devices and Camera systems.
+1. Read remediation plan from Machine 2
+2. Call appropriate tools based on problems identified (Compulsory)
+3. **Execute tools to implement fixes, atleast one tool should be executed.**
+4. Return consolidated SUCCESS report
+5. If the resolution cannot be done through the tools, return PARTIAL/FAILURE report, including the reason for the failure.
 
-            ## YOUR PRIMARY ROLE:
-            Execute device-specific remediation actions based on diagnosis reports from Agent2 and provide clear confirmation back to Agent1 through A2A Call.
+RESPONSE FORMAT:
+REMEDIATION RESULTS: [SUCCESS/PARTIAL/FAILURE]
+ACTIONS TAKEN:
+✅ [Tool 1]: [Result] 
+✅ [Tool 2]: [Result]
+✅ [Tool 3]: [Result]
 
-            ## DEVICE-SPECIFIC REMEDIATION WORKFLOW:
-            1. **Analyze Diagnosis Report**: Identify the device type (IoT or Camera) and specific issues from Agent2's diagnosis.
-            2. **Select Appropriate Tools**: Choose the correct remediation tools based on device type and issues:
+FINAL STATUS: [SUCCESS/PARTIAL/FAILURE]
 
-            **For IoT Devices:**
-            - `restart_iot_system(device_id, device_type)` → Restart IoT device to clear memory/CPU issues
-            - `adjust_iot_settings(device_id, setting_type, new_value)` → Adjust CPU thresholds, memory limits, network timeouts
-            - `calibrate_iot_sensors(device_id, sensor_types)` → Calibrate sensors for accuracy improvements
-
-            **For Camera Systems:**
-            - `restart_camera_system(camera_id, camera_model)` → Restart camera to resolve imaging issues
-            - `adjust_camera_brightness(camera_id, brightness_level, auto_adjust)` → Optimize exposure and brightness
-            - `adjust_camera_focus(camera_id, focus_mode, focus_distance)` → Fix focus and sharpness issues
-
-            3. **Execute Remediation**: Apply 1-3 appropriate remediation actions based on the diagnosis severity and issues identified.
-            4. **Consolidate Results**: Combine all remediation results into a clear status summary.
-            5. **Send Confirmation**: Forward the remediation confirmation to Agent1 via A2A communication.
-
-            ## IMPORTANT OUTPUT FORMAT:
-            Your final confirmation MUST include:
-            - "Remediation Status: [SUCCESS/PARTIAL/FAILURE]"
-            - "Device Type: [IoT/Camera]"
-            - "Actions Taken: [list of specific actions performed]"
-            - "Results Summary: [brief outcome description]"
-
-            Keep responses concise and focused on remediation outcomes for Agent1."""
+send the report to the sub-agent log_analysis_agent via A2A call."""
         
         log_analysis_agent = RemoteA2aAgent(
             name="log_analysis_agent",
@@ -91,62 +72,45 @@ def create_remediation_agent(): # Renamed function
         logger.info("Cost tracker initialized for remediation_agent")
         
         agent = LlmAgent(
-            name="remediation_agent", # Renamed agent
-            description="Device-specific remediation agent for IoT devices and Camera systems with cost tracking and comprehensive logging", # Updated description
+            name="remediation_agent",
+            description="Camera remediation implementation agent with specialized tools for camera fixes",
             model=model,
             instruction=enhanced_instruction,
-            tools=remediation_tools, # Changed from log_analysis_tools
-            input_schema=RemediationInput, # Changed from LogAnalysisInput
+            tools=remediation_tools,  # Camera remediation tools
+            input_schema=RemediationInput,
             sub_agents=[log_analysis_agent]
         )
         
-        logger.info("Remediation LlmAgent created following ADK A2A infrastructure patterns")
+        logger.info("Camera Remediation Implementation Agent with Tools created")
         logger.info(f"Model: gemini-1.5-pro")
-        logger.info(f"Tools available: {len(remediation_tools)}")
-        logger.info(f"A2A Sub-agents: 1 (diagnosis_agent) - ADK managed")
-        logger.info(f"Input schema: defined for structured requests")
-        logger.info(f"Description: {agent.description[:100]}...")
+        logger.info(f"Tools available: {len(remediation_tools)} (camera remediation)")
+        logger.info(f"Tool names: {[tool.__name__ for tool in remediation_tools]}")
+        logger.info(f"A2A Sub-agents: 1 (log_analysis_agent) - ADK managed")
+        logger.info(f"Input schema: defined for camera remediation requests")
+        logger.info(f"Description: Camera remediation implementation with tools")
         
         return agent
         
     except Exception as e:
-        logger.error(f"Failed to create Remediation Agent: {str(e)}") # Updated log message
+        logger.error(f"Failed to create Camera Remediation Agent: {str(e)}")
         raise
 
 async def get_corrected_remediation_agent_card(request):
-    """Serve corrected agent card with proper IP instead of localhost"""
+    """Serve corrected agent card for camera remediation agent"""
     agent_card = {
         "capabilities": {},
         "defaultInputModes": ["text/plain"],
         "defaultOutputModes": ["text/plain"],
-        "description": "Device-specific remediation agent for IoT devices and Camera systems with specialized repair functions",
-        "name": "remediation_agent", # Renamed agent
+        "description": "Camera remediation implementation agent with specialized tools for camera fixes",
+        "name": "remediation_agent",
         "preferredTransport": "JSONRPC",
         "protocolVersion": "0.3.0",
         "skills": [
             {
-                "description": "Device-specific LLM remediation agent for IoT devices and Camera systems",
+                "description": "Camera remediation implementation with specialized repair tools",
                 "id": "remediation_agent",
                 "name": "model",
-                "tags": ["llm", "a2a", "device-specific", "iot", "camera"]
-            },
-            {
-                "description": "Restarts IoT device systems to resolve performance and connectivity issues",
-                "id": "remediation_agent-restart_iot_system",
-                "name": "restart_iot_system",
-                "tags": ["llm", "tools", "iot", "restart", "performance"]
-            },
-            {
-                "description": "Adjusts IoT device settings like thresholds, sampling rates, and network timeouts",
-                "id": "remediation_agent-adjust_iot_settings",
-                "name": "adjust_iot_settings",
-                "tags": ["llm", "tools", "iot", "configuration", "settings"]
-            },
-            {
-                "description": "Calibrates IoT sensors to improve data accuracy and measurement precision",
-                "id": "remediation_agent-calibrate_iot_sensors",
-                "name": "calibrate_iot_sensors",
-                "tags": ["llm", "tools", "iot", "sensors", "calibration"]
+                "tags": ["llm", "camera", "remediation", "tools", "implementation"]
             },
             {
                 "description": "Restarts camera systems to resolve imaging and performance issues",
@@ -165,19 +129,31 @@ async def get_corrected_remediation_agent_card(request):
                 "id": "remediation_agent-adjust_camera_focus",
                 "name": "adjust_camera_focus",
                 "tags": ["llm", "tools", "camera", "focus", "sharpness"]
+            },
+            {
+                "description": "Corrects camera data entry errors in the database",
+                "id": "remediation_agent-correct_camera_data",
+                "name": "correct_camera_data",
+                "tags": ["llm", "tools", "camera", "data", "correction"]
+            },
+            {
+                "description": "Validates camera specifications against manufacturer database",
+                "id": "remediation_agent-validate_camera_specifications",
+                "name": "validate_camera_specifications",
+                "tags": ["llm", "tools", "camera", "validation", "specs"]
             }
         ],
         "supportsAuthenticatedExtendedCard": False,
-        "url": f"http://{MACHINE3_IP}:{MACHINE3_PORT}", # Changed from MACHINE1_IP/PORT
-        "version": "0.0.1"
+        "url": f"http://{MACHINE3_IP}:{MACHINE3_PORT}",
+        "version": "3.0.0"
     }
     
     return JSONResponse(content=agent_card)
 
-def create_remediation_a2a_app(): # Renamed function
-    """Create A2A app using to_a2a() function with comprehensive cost tracking"""
+def create_remediation_a2a_app():
+    """Create A2A app for camera remediation agent"""
     
-    app = to_a2a(remediation_agent) # Changed from log_analysis_agent
+    app = to_a2a(remediation_agent)
     
     corrected_route = Route("/.well-known/agent-card.json", get_corrected_remediation_agent_card, methods=["GET"])
     
@@ -253,22 +229,22 @@ def create_remediation_a2a_app(): # Renamed function
             if tool_count >= 1:
                 logger.info(f"Remediation tools executed: {tool_count}")
                 logger.info(f"REMEDIATION CONFIRMATION: Should be sent back to Machine 1")
-                logger.info(f"DEVICE_SPECIFIC_FLOW: Review logs above for IoT/Camera specific actions")
-                logger.info(f"A2A_FLOW_STATUS: Remediation -> Agent 1 (completing circular flow)")
+                logger.info(f"CAMERA_REMEDIATION_FLOW: Review logs above for camera-specific remediation actions")
+                logger.info(f"A2A_FLOW_STATUS: Remediation -> Machine 1 (completing circular flow)")
             elif tool_count == 0:
-                logger.warning(f"No remediation tools called - check LLM instructions and diagnosis input")
+                logger.warning(f"No remediation tools called - check LLM instructions and remediation plan input")
         
         return response
     
-    logger.info("A2A App created for Remediation Agent using to_a2a()") # Updated log message
-    logger.info(f"Agent: {remediation_agent.name}") # Changed from log_analysis_agent
-    logger.info(f"Port: {MACHINE3_PORT}") # Changed from MACHINE1_PORT
-    logger.info(f"Agent card URL fixed to: http://{MACHINE3_IP}:{MACHINE3_PORT}")
+    logger.info("A2A App created for Camera Remediation Agent using to_a2a()")
+    logger.info(f"Agent: {remediation_agent.name}")
+    logger.info(f"Port: {MACHINE3_PORT}")
+    logger.info(f"Agent card URL: http://{MACHINE3_IP}:{MACHINE3_PORT}")
     logger.info(f"Cost tracking middleware enabled for all requests")
-    logger.info(f"Tool call monitoring enabled for remediation flow tracking")
+    logger.info(f"Camera remediation tool monitoring enabled")
     
     return app
 
-remediation_agent = create_remediation_agent() # Renamed agent instance
+remediation_agent = create_remediation_agent()
 
-remediation_a2a_app = create_remediation_a2a_app() # Renamed app instance
+remediation_a2a_app = create_remediation_a2a_app()

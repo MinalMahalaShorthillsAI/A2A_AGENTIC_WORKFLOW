@@ -1,137 +1,24 @@
-# Device-Specific Remediation Tools for IoT and Camera Systems
-
-import os
-import json
-import asyncio
-from datetime import datetime
 import random
-
-# try:
-#     from .logger_config import logger
-# except ImportError:
-#     from logger_config import logger
+from datetime import datetime
 from logger_config import logger
-import sys
-sys.path.append('..')
-from config import MACHINE1_IP, MACHINE1_PORT, MACHINE2_IP, MACHINE2_PORT, MACHINE3_IP, MACHINE3_PORT
 
-# Global counter for tracking tool calls in this session
+# ============== TOOL CALL COUNTER ==============
+
 _tool_call_counter = 0
+
+def _increment_tool_counter():
+    """Increment the tool call counter for tracking"""
+    global _tool_call_counter
+    _tool_call_counter += 1
 
 def get_tool_call_counter():
     """Get current tool call count"""
     return _tool_call_counter
 
 def reset_tool_call_counter():
-    """Reset tool call counter for new request"""
+    """Reset tool call counter"""
     global _tool_call_counter
     _tool_call_counter = 0
-
-def _increment_tool_counter():
-    """Increment tool call counter"""
-    global _tool_call_counter
-    _tool_call_counter += 1
-    logger.info(f"TOOL_CALL_COUNT: {_tool_call_counter}")
-
-# ============== IoT DEVICE REMEDIATION FUNCTIONS ==============
-
-def restart_iot_system(device_id: str, device_type: str):
-    """
-    Restarts an IoT device system to resolve performance and connectivity issues.
-    """
-    _increment_tool_counter()
-    logger.info(f"MOCK: Restarting IoT system for device {device_id}")
-    
-    # Simulate restart success/failure
-    success = random.choice([True, True, True, False])  # 75% success rate
-    
-    if success:
-        return {
-            "status": "iot_system_restarted",
-            "device_id": device_id,
-            "device_type": device_type,
-            "timestamp": datetime.now().isoformat(),
-            "action": "System Restart",
-            "message": f"IoT device {device_id} system restarted successfully. CPU and memory cleared, network reconnected.",
-            "result": "SUCCESS",
-            "estimated_downtime": "30 seconds"
-        }
-    else:
-        return {
-            "status": "iot_restart_failed",
-            "device_id": device_id,
-            "device_type": device_type,
-            "timestamp": datetime.now().isoformat(),
-            "action": "System Restart",
-            "message": f"IoT device {device_id} restart failed. Hardware intervention may be required.",
-            "result": "FAILURE",
-            "error_code": "SYS_RESTART_TIMEOUT"
-        }
-
-def adjust_iot_settings(device_id: str, setting_type: str, new_value: str):
-    """
-    Adjusts configuration settings on IoT devices (sampling rate, thresholds, etc.).
-    """
-    _increment_tool_counter()
-    logger.info(f"MOCK: Adjusting IoT setting {setting_type} to {new_value} for device {device_id}")
-    
-    # Common IoT settings adjustments
-    setting_configs = {
-        "sampling_rate": {"unit": "Hz", "typical_range": "1-100"},
-        "cpu_threshold": {"unit": "%", "typical_range": "70-95"},
-        "memory_threshold": {"unit": "%", "typical_range": "80-95"},
-        "network_timeout": {"unit": "ms", "typical_range": "1000-10000"},
-        "sensor_calibration": {"unit": "offset", "typical_range": "-10 to +10"}
-    }
-    
-    config = setting_configs.get(setting_type, {"unit": "value", "typical_range": "varies"})
-    
-    return {
-        "status": "iot_setting_adjusted",
-        "device_id": device_id,
-        "setting_type": setting_type,
-        "new_value": new_value,
-        "unit": config["unit"],
-        "timestamp": datetime.now().isoformat(),
-        "action": "Configuration Update",
-        "message": f"IoT device {device_id} {setting_type} adjusted to {new_value} {config['unit']}",
-        "result": "SUCCESS",
-        "previous_value": "auto-detected"
-    }
-
-def calibrate_iot_sensors(device_id: str, sensor_types: str):
-    """
-    Calibrates IoT device sensors to improve data accuracy.
-    """
-    _increment_tool_counter()
-    logger.info(f"MOCK: Calibrating IoT sensors {sensor_types} for device {device_id}")
-    
-    sensors = sensor_types.split(",")
-    calibration_results = []
-    
-    for sensor in sensors:
-        sensor = sensor.strip()
-        # Simulate calibration offset
-        offset = round(random.uniform(-2.5, 2.5), 2)
-        accuracy_improvement = round(random.uniform(5, 15), 1)
-        
-        calibration_results.append({
-            "sensor_type": sensor,
-            "calibration_offset": offset,
-            "accuracy_improvement": f"{accuracy_improvement}%",
-            "status": "calibrated"
-        })
-    
-    return {
-        "status": "iot_sensors_calibrated",
-        "device_id": device_id,
-        "sensors_calibrated": calibration_results,
-        "timestamp": datetime.now().isoformat(),
-        "action": "Sensor Calibration",
-        "message": f"IoT device {device_id} sensors calibrated: {len(sensors)} sensors optimized",
-        "result": "SUCCESS",
-        "total_sensors": len(sensors)
-    }
 
 # ============== CAMERA SYSTEM REMEDIATION FUNCTIONS ==============
 
@@ -202,42 +89,95 @@ def adjust_camera_brightness(camera_id: str, brightness_level: str, auto_adjust:
 
 def adjust_camera_focus(camera_id: str, focus_mode: str = "auto", focus_distance: str = "infinity"):
     """
-    Adjusts camera focus settings to improve image sharpness.
+    Adjusts camera focus settings to improve image sharpness and clarity.
     """
     _increment_tool_counter()
-    logger.info(f"MOCK: Adjusting camera focus to {focus_mode} mode for {camera_id}")
+    logger.info(f"MOCK: Adjusting camera focus mode to {focus_mode} for {camera_id}")
     
-    # Focus adjustment simulation
-    focus_results = {
-        "auto": {"method": "continuous_af", "accuracy": "95%", "speed": "fast"},
-        "manual": {"method": "manual_ring", "accuracy": "99%", "speed": "manual"},
-        "macro": {"method": "close_focus", "accuracy": "98%", "speed": "slow"},
-        "sport": {"method": "predictive_af", "accuracy": "92%", "speed": "very_fast"}
+    # Simulate focus accuracy based on mode
+    accuracy_mapping = {
+        "auto": random.choice(["excellent", "good", "fair"]),
+        "manual": random.choice(["excellent", "good"]),
+        "macro": "excellent",
+        "infinity": "good"
     }
     
-    result = focus_results.get(focus_mode.lower(), focus_results["auto"])
+    result = {
+        "accuracy": accuracy_mapping.get(focus_mode, "good"),
+        "focus_distance": focus_distance,
+        "focus_time": f"{random.randint(1, 3)} seconds"
+    }
     
     return {
-        "status": "camera_focus_adjusted", 
+        "status": "camera_focus_adjusted",
         "camera_id": camera_id,
         "focus_mode": focus_mode,
         "focus_distance": focus_distance,
-        "focus_method": result["method"],
         "focus_accuracy": result["accuracy"],
-        "focus_speed": result["speed"],
+        "focus_time": result["focus_time"],
         "timestamp": datetime.now().isoformat(),
         "action": "Focus Adjustment",
         "message": f"Camera {camera_id} focus adjusted to {focus_mode} mode with {result['accuracy']} accuracy",
         "result": "SUCCESS"
     }
 
+def correct_camera_data(camera_id: str, field_name: str, correct_value: str):
+    """
+    Corrects camera data entry errors in the database.
+    """
+    _increment_tool_counter()
+    logger.info(f"MOCK: Correcting camera data field {field_name} for {camera_id}")
+    
+    return {
+        "status": "camera_data_corrected",
+        "camera_id": camera_id,
+        "field_corrected": field_name,
+        "new_value": correct_value,
+        "timestamp": datetime.now().isoformat(),
+        "action": "Data Correction",
+        "message": f"Camera {camera_id} data field '{field_name}' corrected to '{correct_value}'",
+        "result": "SUCCESS"
+    }
+
+def validate_camera_specifications(camera_id: str):
+    """
+    Validates camera specifications against manufacturer database.
+    """
+    _increment_tool_counter()
+    logger.info(f"MOCK: Validating camera specifications for {camera_id}")
+    
+    # Simulate validation results
+    validation_success = random.choice([True, True, False])  # 66% success rate
+    
+    if validation_success:
+        return {
+            "status": "camera_specs_validated",
+            "camera_id": camera_id,
+            "validation_result": "PASSED",
+            "timestamp": datetime.now().isoformat(),
+            "action": "Specification Validation",
+            "message": f"Camera {camera_id} specifications validated successfully against manufacturer database",
+            "result": "SUCCESS",
+            "fields_validated": ["resolution", "weight", "dimensions", "focus_range"]
+        }
+    else:
+        return {
+            "status": "camera_specs_validation_failed",
+            "camera_id": camera_id,
+            "validation_result": "FAILED",
+            "timestamp": datetime.now().isoformat(),
+            "action": "Specification Validation",
+            "message": f"Camera {camera_id} specifications validation failed - inconsistencies found",
+            "result": "FAILURE",
+            "error_fields": ["weight", "dimensions"]
+        }
+
 # ============== TOOLS LIST ==============
 
 remediation_tools = [
-    restart_iot_system,
-    adjust_iot_settings,
-    calibrate_iot_sensors,
     restart_camera_system,
     adjust_camera_brightness,
-    adjust_camera_focus
+    adjust_camera_focus,
+    correct_camera_data,
+    validate_camera_specifications
 ]

@@ -1,0 +1,1055 @@
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Enhanced Multi-Schema Diagnosis LlmAgent created following ADK patterns
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Tools available: 5 (IoT + Camera diagnostics)
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Tool names: ['diagnose_iot_device', 'diagnose_camera_equipment', 'analyze_root_cause', 'assess_severity_level', 'generate_remediation_plan']
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for multi-schema diagnosis requests
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Description: Expert multi-schema diagnosis with intelligent tool selection...
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 12:49:13 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Enhanced Multi-Schema Diagnosis LlmAgent created following ADK patterns
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Tools available: 5 (IoT + Camera diagnostics)
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Tool names: ['diagnose_iot_device', 'diagnose_camera_equipment', 'analyze_root_cause', 'assess_severity_level', 'generate_remediation_plan']
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for multi-schema diagnosis requests
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Description: Expert multi-schema diagnosis with intelligent tool selection...
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 12:52:15 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 12:52:55 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 12:52:55 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757316175_d50893a4 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 12:52:55 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757316175_d50893a4 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 12:53:00 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 12:53:00 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757316180_a33491e1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 12:53:00 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757316180_a33491e1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 12:53:00 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 12:53:00 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757316180_49f90b90 | Input tokens (estimated): 779
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: analyze_root_cause() invoked by LLM
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | Input: Original report (321 chars)
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ANALYSIS: Extracting metrics directly from report
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | 🔬 Independent root cause analysis completed: 1 causes identified
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: assess_severity_level() invoked by LLM
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | Input: Original report (321 chars)
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ASSESSMENT: Determining severity from report metrics
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | ⚖️ Independent severity assessment: LOW (score: 0)
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: generate_remediation_plan() invoked by LLM
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | Input: Original report (321 chars)
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT PLANNING: Creating remediation from report data
+2025-09-08 12:53:09 | INFO     | DIAGNOSIS_AGENT | 📝 Independent remediation plan generated
+2025-09-08 12:53:13 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757316180_49f90b90 | MODEL: gemini-1.5-pro | TOKENS: 779→1 | COST: $0.000979 | SESSION_TOTAL: $0.000989
+2025-09-08 12:53:13 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757316180_49f90b90 | Input: 779 tokens ($0.000974) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 12:53:13 | WARNING  | DIAGNOSIS_AGENT | Partial execution: 3 tools called - missing remediation_agent call
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Enhanced Multi-Schema Diagnosis LlmAgent created following ADK patterns
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Tools available: 5 (IoT + Camera diagnostics)
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Tool names: ['diagnose_iot_device', 'diagnose_camera_equipment', 'analyze_root_cause', 'assess_severity_level', 'generate_remediation_plan']
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for multi-schema diagnosis requests
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Description: Expert multi-schema diagnosis with intelligent tool selection...
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 13:01:46 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 13:01:56 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:01:56 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757316716_f33dead2 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 13:01:56 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757316716_f33dead2 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:02:04 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:02:04 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757316724_6a332de4 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 13:02:04 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757316724_6a332de4 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:02:04 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 13:02:04 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757316724_c3aae7ed | Input tokens (estimated): 805
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: diagnose_camera_equipment() invoked by LLM
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | Input: Original report (595 chars)
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | LLM REASONING: Detected Camera schema -> Selected diagnose_camera_equipment()
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | 📸 Camera diagnosis completed for 1001: LOW severity
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: analyze_root_cause() invoked by LLM
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | Input: Original report (595 chars)
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ANALYSIS: Extracting metrics directly from report
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | 🔬 Independent root cause analysis completed: 1 causes identified
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: assess_severity_level() invoked by LLM
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | Input: Original report (595 chars)
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ASSESSMENT: Determining severity from report metrics
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | ⚖️ Independent severity assessment: LOW (score: 3)
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: generate_remediation_plan() invoked by LLM
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | Input: Original report (595 chars)
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT PLANNING: Creating remediation from report data
+2025-09-08 13:02:14 | INFO     | DIAGNOSIS_AGENT | 📝 Independent remediation plan generated
+2025-09-08 13:02:18 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757316724_c3aae7ed | MODEL: gemini-1.5-pro | TOKENS: 805→1 | COST: $0.001011 | SESSION_TOTAL: $0.001021
+2025-09-08 13:02:18 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757316724_c3aae7ed | Input: 805 tokens ($0.001006) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:02:18 | INFO     | DIAGNOSIS_AGENT | All diagnostic tools called: 4
+2025-09-08 13:02:18 | INFO     | DIAGNOSIS_AGENT | REMEDIATION REPORT: Should be forwarded to Machine 3
+2025-09-08 13:02:18 | INFO     | DIAGNOSIS_AGENT | DATA FLOW CHECK: Review logs above for any data loss warnings
+2025-09-08 13:24:11 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:24:11 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318051_cab76547 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.001026
+2025-09-08 13:24:11 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318051_cab76547 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:25:14 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:25:14 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318114_07449a7b | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.001031
+2025-09-08 13:25:14 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318114_07449a7b | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:26:42 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:26:42 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318202_361e45c8 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.001036
+2025-09-08 13:26:42 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318202_361e45c8 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:26:56 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:26:56 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318216_c1daf310 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.001041
+2025-09-08 13:26:56 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318216_c1daf310 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:26:56 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 13:26:56 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757318216_4d00dda2 | Input tokens (estimated): 987
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: diagnose_camera_equipment() invoked by LLM
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | Input: Original report (391 chars)
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | LLM REASONING: Detected Camera schema -> Selected diagnose_camera_equipment()
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | 📸 Camera diagnosis completed for UNKNOWN: LOW severity
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: analyze_root_cause() invoked by LLM
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | Input: Original report (391 chars)
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ANALYSIS: Extracting metrics directly from report
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | 🔬 Independent root cause analysis completed: 1 causes identified
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: assess_severity_level() invoked by LLM
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | Input: Original report (391 chars)
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ASSESSMENT: Determining severity from report metrics
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | ⚖️ Independent severity assessment: LOW (score: 0)
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: generate_remediation_plan() invoked by LLM
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | Input: Original report (391 chars)
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT PLANNING: Creating remediation from report data
+2025-09-08 13:27:04 | INFO     | DIAGNOSIS_AGENT | 📝 Independent remediation plan generated
+2025-09-08 13:27:06 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318216_4d00dda2 | MODEL: gemini-1.5-pro | TOKENS: 987→1 | COST: $0.001239 | SESSION_TOTAL: $0.002280
+2025-09-08 13:27:06 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318216_4d00dda2 | Input: 987 tokens ($0.001234) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:27:06 | INFO     | DIAGNOSIS_AGENT | All diagnostic tools called: 4
+2025-09-08 13:27:06 | INFO     | DIAGNOSIS_AGENT | REMEDIATION REPORT: Should be forwarded to Machine 3
+2025-09-08 13:27:06 | INFO     | DIAGNOSIS_AGENT | DATA FLOW CHECK: Review logs above for any data loss warnings
+2025-09-08 13:38:37 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:38:37 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318917_0106f2bb | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.002285
+2025-09-08 13:38:37 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318917_0106f2bb | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:38:43 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:38:43 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318923_a844807f | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.002290
+2025-09-08 13:38:43 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318923_a844807f | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:38:43 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 13:38:43 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757318923_9c6354ae | Input tokens (estimated): 2406
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: diagnose_camera_equipment() invoked by LLM
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | Input: Original report (437 chars)
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | LLM REASONING: Detected Camera schema -> Selected diagnose_camera_equipment()
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | 📸 Camera diagnosis completed for UNKNOWN: LOW severity
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: analyze_root_cause() invoked by LLM
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | Input: Original report (437 chars)
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ANALYSIS: Extracting metrics directly from report
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | 🔬 Independent root cause analysis completed: 1 causes identified
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: assess_severity_level() invoked by LLM
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | Input: Original report (437 chars)
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ASSESSMENT: Determining severity from report metrics
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | ⚖️ Independent severity assessment: LOW (score: 0)
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: generate_remediation_plan() invoked by LLM
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | Input: Original report (437 chars)
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT PLANNING: Creating remediation from report data
+2025-09-08 13:38:50 | INFO     | DIAGNOSIS_AGENT | 📝 Independent remediation plan generated
+2025-09-08 13:38:54 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757318923_9c6354ae | MODEL: gemini-1.5-pro | TOKENS: 2406→1 | COST: $0.003012 | SESSION_TOTAL: $0.005302
+2025-09-08 13:38:54 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757318923_9c6354ae | Input: 2406 tokens ($0.003008) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:38:54 | INFO     | DIAGNOSIS_AGENT | All diagnostic tools called: 4
+2025-09-08 13:38:54 | INFO     | DIAGNOSIS_AGENT | REMEDIATION REPORT: Should be forwarded to Machine 3
+2025-09-08 13:38:54 | INFO     | DIAGNOSIS_AGENT | DATA FLOW CHECK: Review logs above for any data loss warnings
+2025-09-08 13:44:50 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:44:50 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319290_a44be967 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.005307
+2025-09-08 13:44:50 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319290_a44be967 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:45:02 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:45:02 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319302_2862c8bf | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.005312
+2025-09-08 13:45:02 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319302_2862c8bf | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:45:02 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 13:45:02 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757319302_8e554813 | Input tokens (estimated): 2340
+2025-09-08 13:45:23 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: diagnose_camera_equipment() invoked by LLM
+2025-09-08 13:45:23 | INFO     | DIAGNOSIS_AGENT | Input: Original report (6272 chars)
+2025-09-08 13:45:23 | INFO     | DIAGNOSIS_AGENT | LLM REASONING: Detected Camera schema -> Selected diagnose_camera_equipment()
+2025-09-08 13:45:23 | INFO     | DIAGNOSIS_AGENT | 📸 Camera diagnosis completed for UNKNOWN: LOW severity
+2025-09-08 13:45:24 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319302_8e554813 | MODEL: gemini-1.5-pro | TOKENS: 2340→1 | COST: $0.002930 | SESSION_TOTAL: $0.008242
+2025-09-08 13:45:24 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319302_8e554813 | Input: 2340 tokens ($0.002925) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:45:24 | WARNING  | DIAGNOSIS_AGENT | Partial execution: Only 1 tools called - check LLM instructions
+2025-09-08 13:53:45 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:53:45 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319825_a07b010a | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.008247
+2025-09-08 13:53:45 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319825_a07b010a | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:53:58 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:53:58 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319838_f2d81d20 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.008252
+2025-09-08 13:53:58 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319838_f2d81d20 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:53:58 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 13:53:58 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757319838_070bf44a | Input tokens (estimated): 2444
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: diagnose_camera_equipment() invoked by LLM
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | Input: Original report (399 chars)
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | LLM REASONING: Detected Camera schema -> Selected diagnose_camera_equipment()
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | 📸 Camera diagnosis completed for UNKNOWN: LOW severity
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: analyze_root_cause() invoked by LLM
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | Input: Original report (399 chars)
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ANALYSIS: Extracting metrics directly from report
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | 🔬 Independent root cause analysis completed: 1 causes identified
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: assess_severity_level() invoked by LLM
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | Input: Original report (399 chars)
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ASSESSMENT: Determining severity from report metrics
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | ⚖️ Independent severity assessment: LOW (score: 0)
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: generate_remediation_plan() invoked by LLM
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | Input: Original report (399 chars)
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT PLANNING: Creating remediation from report data
+2025-09-08 13:54:06 | INFO     | DIAGNOSIS_AGENT | 📝 Independent remediation plan generated
+2025-09-08 13:54:09 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319838_070bf44a | MODEL: gemini-1.5-pro | TOKENS: 2444→1 | COST: $0.003060 | SESSION_TOTAL: $0.011312
+2025-09-08 13:54:09 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319838_070bf44a | Input: 2444 tokens ($0.003055) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:54:09 | INFO     | DIAGNOSIS_AGENT | All diagnostic tools called: 4
+2025-09-08 13:54:09 | INFO     | DIAGNOSIS_AGENT | REMEDIATION REPORT: Should be forwarded to Machine 3
+2025-09-08 13:54:09 | INFO     | DIAGNOSIS_AGENT | DATA FLOW CHECK: Review logs above for any data loss warnings
+2025-09-08 13:55:49 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 13:55:49 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319949_811abd96 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.011317
+2025-09-08 13:55:49 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319949_811abd96 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:56:04 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 13:56:04 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757319964_ca1ae9e6 | Input tokens (estimated): 2451
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: diagnose_camera_equipment() invoked by LLM
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | Input: Original report (398 chars)
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | LLM REASONING: Detected Camera schema -> Selected diagnose_camera_equipment()
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | 📸 Camera diagnosis completed for UNKNOWN: LOW severity
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: analyze_root_cause() invoked by LLM
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | Input: Original report (398 chars)
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ANALYSIS: Extracting metrics directly from report
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | 🔬 Independent root cause analysis completed: 1 causes identified
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: assess_severity_level() invoked by LLM
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | Input: Original report (398 chars)
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT ASSESSMENT: Determining severity from report metrics
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | ⚖️ Independent severity assessment: LOW (score: 0)
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | FUNCTION CALL: generate_remediation_plan() invoked by LLM
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | Input: Original report (398 chars)
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | INDEPENDENT PLANNING: Creating remediation from report data
+2025-09-08 13:56:13 | INFO     | DIAGNOSIS_AGENT | 📝 Independent remediation plan generated
+2025-09-08 13:56:15 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757319964_ca1ae9e6 | MODEL: gemini-1.5-pro | TOKENS: 2451→1 | COST: $0.003069 | SESSION_TOTAL: $0.014386
+2025-09-08 13:56:15 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757319964_ca1ae9e6 | Input: 2451 tokens ($0.003064) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 13:56:15 | INFO     | DIAGNOSIS_AGENT | All diagnostic tools called: 4
+2025-09-08 13:56:15 | INFO     | DIAGNOSIS_AGENT | REMEDIATION REPORT: Should be forwarded to Machine 3
+2025-09-08 13:56:15 | INFO     | DIAGNOSIS_AGENT | DATA FLOW CHECK: Review logs above for any data loss warnings
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Diagnosis Agent created following ADK patterns
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera diagnosis requests
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Description: Pure LLM camera diagnosis with intelligent analysis
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:03:07 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:03:11 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:03:11 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757320391_92d023b1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:03:11 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757320391_92d023b1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:03:24 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:03:24 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757320404_637484ec | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:03:24 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757320404_637484ec | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:03:24 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:03:24 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757320404_9b65ba94 | Input tokens (estimated): 2490
+2025-09-08 14:03:29 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757320404_9b65ba94 | MODEL: gemini-1.5-pro | TOKENS: 2490→1 | COST: $0.003118 | SESSION_TOTAL: $0.003128
+2025-09-08 14:03:29 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757320404_9b65ba94 | Input: 2490 tokens ($0.003113) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:03:29 | INFO     | DIAGNOSIS_AGENT | Pure LLM diagnosis completed - tool-free architecture
+2025-09-08 14:03:29 | INFO     | DIAGNOSIS_AGENT | REMEDIATION REPORT: Should be forwarded to Machine 3 if HIGH/CRITICAL
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Diagnosis Agent created following ADK patterns
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera diagnosis requests
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Description: Pure LLM camera diagnosis with intelligent analysis
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:07:47 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:08:00 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:08:00 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757320680_afec74fe | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:08:00 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757320680_afec74fe | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:08:17 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:08:17 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757320697_a6f6172b | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:08:17 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757320697_a6f6172b | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:08:17 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:08:17 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757320697_250e6c34 | Input tokens (estimated): 2524
+2025-09-08 14:08:20 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757320697_250e6c34 | MODEL: gemini-1.5-pro | TOKENS: 2524→1 | COST: $0.003160 | SESSION_TOTAL: $0.003170
+2025-09-08 14:08:20 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757320697_250e6c34 | Input: 2524 tokens ($0.003155) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:08:20 | INFO     | DIAGNOSIS_AGENT | Pure LLM diagnosis completed - tool-free architecture
+2025-09-08 14:08:20 | INFO     | DIAGNOSIS_AGENT | REMEDIATION REPORT: Should be forwarded to Machine 3 if HIGH/CRITICAL
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Agent created following ADK patterns
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera remediation requests
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Description: Pure LLM camera remediation with action planning
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:12:02 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:15:47 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:15:47 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321147_0f586338 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:15:47 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321147_0f586338 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:16:31 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:16:31 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321191_16b7c3ca | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:16:31 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321191_16b7c3ca | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:16:46 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:16:46 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321206_23f6476b | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000015
+2025-09-08 14:16:46 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321206_23f6476b | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:16:46 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:16:46 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757321206_43e4252e | Input tokens (estimated): 2433
+2025-09-08 14:16:49 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321206_43e4252e | MODEL: gemini-1.5-pro | TOKENS: 2433→1 | COST: $0.003046 | SESSION_TOTAL: $0.003061
+2025-09-08 14:16:49 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321206_43e4252e | Input: 2433 tokens ($0.003041) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:16:49 | INFO     | DIAGNOSIS_AGENT | Pure LLM remediation completed - tool-free architecture
+2025-09-08 14:16:49 | INFO     | DIAGNOSIS_AGENT | REMEDIATION PLAN: Should be forwarded to Machine 3
+2025-09-08 14:27:47 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:27:47 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321867_159efa70 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.003066
+2025-09-08 14:27:47 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321867_159efa70 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Agent created following ADK patterns
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera remediation requests
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Description: Pure LLM camera remediation with action planning
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:28:19 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:28:22 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:28:22 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321902_bb42e209 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:28:22 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321902_bb42e209 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:28:29 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:28:29 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321909_f809d695 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:28:29 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321909_f809d695 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:28:50 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:28:50 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321930_0dc667f5 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000015
+2025-09-08 14:28:50 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321930_0dc667f5 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:29:00 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:29:00 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321940_fb168557 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000020
+2025-09-08 14:29:00 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321940_fb168557 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:29:00 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:29:00 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757321940_e4c7d786 | Input tokens (estimated): 2335
+2025-09-08 14:29:03 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321940_e4c7d786 | MODEL: gemini-1.5-pro | TOKENS: 2335→1 | COST: $0.002924 | SESSION_TOTAL: $0.002944
+2025-09-08 14:29:03 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321940_e4c7d786 | Input: 2335 tokens ($0.002919) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:29:03 | INFO     | DIAGNOSIS_AGENT | Pure LLM remediation completed - tool-free architecture
+2025-09-08 14:29:03 | INFO     | DIAGNOSIS_AGENT | REMEDIATION PLAN: Should be forwarded to Machine 3
+2025-09-08 14:29:07 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:29:07 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757321947_c20fd8f8 | Input tokens (estimated): 2258
+2025-09-08 14:29:09 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757321947_c20fd8f8 | MODEL: gemini-1.5-pro | TOKENS: 2258→1 | COST: $0.002827 | SESSION_TOTAL: $0.005771
+2025-09-08 14:29:09 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757321947_c20fd8f8 | Input: 2258 tokens ($0.002822) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:29:09 | INFO     | DIAGNOSIS_AGENT | Pure LLM remediation completed - tool-free architecture
+2025-09-08 14:29:09 | INFO     | DIAGNOSIS_AGENT | REMEDIATION PLAN: Should be forwarded to Machine 3
+2025-09-08 14:38:04 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:38:04 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322484_24706e58 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.005776
+2025-09-08 14:38:04 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322484_24706e58 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:38:14 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:38:14 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757322494_0b4dfb9e | Input tokens (estimated): 2342
+2025-09-08 14:38:17 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322494_0b4dfb9e | MODEL: gemini-1.5-pro | TOKENS: 2342→1 | COST: $0.002932 | SESSION_TOTAL: $0.008708
+2025-09-08 14:38:17 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322494_0b4dfb9e | Input: 2342 tokens ($0.002927) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:38:17 | INFO     | DIAGNOSIS_AGENT | Pure LLM remediation completed - tool-free architecture
+2025-09-08 14:38:17 | INFO     | DIAGNOSIS_AGENT | REMEDIATION PLAN: Should be forwarded to Machine 3
+2025-09-08 14:38:22 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:38:22 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757322502_0da07777 | Input tokens (estimated): 2406
+2025-09-08 14:38:26 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322502_0da07777 | MODEL: gemini-1.5-pro | TOKENS: 2406→1 | COST: $0.003012 | SESSION_TOTAL: $0.011720
+2025-09-08 14:38:26 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322502_0da07777 | Input: 2406 tokens ($0.003008) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:38:26 | INFO     | DIAGNOSIS_AGENT | Pure LLM remediation completed - tool-free architecture
+2025-09-08 14:38:26 | INFO     | DIAGNOSIS_AGENT | REMEDIATION PLAN: Should be forwarded to Machine 3
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:41:46 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:41:55 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:41:55 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322715_382f7235 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:41:55 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322715_382f7235 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:42:05 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:42:05 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322725_3dd4b169 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:42:05 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322725_3dd4b169 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:42:05 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:42:05 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757322725_d26784f5 | Input tokens (estimated): 2397
+2025-09-08 14:42:08 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322725_d26784f5 | MODEL: gemini-1.5-pro | TOKENS: 2397→1 | COST: $0.003001 | SESSION_TOTAL: $0.003011
+2025-09-08 14:42:08 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322725_d26784f5 | Input: 2397 tokens ($0.002996) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:42:08 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:42:08 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:42:13 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:42:13 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757322733_7b8ca95a | Input tokens (estimated): 2443
+2025-09-08 14:42:24 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322733_7b8ca95a | MODEL: gemini-1.5-pro | TOKENS: 2443→1 | COST: $0.003059 | SESSION_TOTAL: $0.006070
+2025-09-08 14:42:24 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322733_7b8ca95a | Input: 2443 tokens ($0.003054) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:42:24 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:42:24 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:45:11 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:45:11 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322911_243f030c | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.006075
+2025-09-08 14:45:11 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322911_243f030c | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:45:20 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:45:20 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757322920_9e6d49ed | Input tokens (estimated): 2369
+2025-09-08 14:45:23 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322920_9e6d49ed | MODEL: gemini-1.5-pro | TOKENS: 2369→1 | COST: $0.002966 | SESSION_TOTAL: $0.009041
+2025-09-08 14:45:23 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322920_9e6d49ed | Input: 2369 tokens ($0.002961) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:45:23 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:45:23 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:45:28 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:45:28 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757322928_48fb7904 | Input tokens (estimated): 2500
+2025-09-08 14:45:31 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322928_48fb7904 | MODEL: gemini-1.5-pro | TOKENS: 2500→1 | COST: $0.003130 | SESSION_TOTAL: $0.012171
+2025-09-08 14:45:31 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322928_48fb7904 | Input: 2500 tokens ($0.003125) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:45:31 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:45:31 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:46:34 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:46:36 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:46:36 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757322996_022c5ed8 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:46:36 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757322996_022c5ed8 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:46:45 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:46:45 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323005_ba704a0f | Input tokens (estimated): 2262
+2025-09-08 14:46:48 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323005_ba704a0f | MODEL: gemini-1.5-pro | TOKENS: 2262→1 | COST: $0.002832 | SESSION_TOTAL: $0.002837
+2025-09-08 14:46:48 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323005_ba704a0f | Input: 2262 tokens ($0.002828) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:46:48 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:46:48 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:47:52 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:47:54 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:47:54 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323074_86ef2c37 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:47:54 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323074_86ef2c37 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:48:07 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:48:07 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323087_bc7382e5 | Input tokens (estimated): 2250
+2025-09-08 14:48:10 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323087_bc7382e5 | MODEL: gemini-1.5-pro | TOKENS: 2250→1 | COST: $0.002817 | SESSION_TOTAL: $0.002822
+2025-09-08 14:48:10 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323087_bc7382e5 | Input: 2250 tokens ($0.002812) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:48:10 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:48:10 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:48:52 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:48:52 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323132_b5afe0a3 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.002827
+2025-09-08 14:48:52 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323132_b5afe0a3 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:49:04 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:49:04 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323144_aa54ae74 | Input tokens (estimated): 2385
+2025-09-08 14:49:16 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:49:16 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323156_e54206ee | Input tokens (estimated): 3742
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323156_e54206ee | MODEL: gemini-1.5-pro | TOKENS: 3742→1 | COST: $0.004683 | SESSION_TOTAL: $0.007510
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323156_e54206ee | Input: 3742 tokens ($0.004678) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323144_aa54ae74 | MODEL: gemini-1.5-pro | TOKENS: 2385→1 | COST: $0.002986 | SESSION_TOTAL: $0.010496
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323144_aa54ae74 | Input: 2385 tokens ($0.002981) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:49:19 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:50:51 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:51:42 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:51:45 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:51:45 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323305_4213796e | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:51:45 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323305_4213796e | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:51:54 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:51:54 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323314_6810f7d1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:51:54 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323314_6810f7d1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:51:54 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:51:54 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323314_40470e79 | Input tokens (estimated): 2318
+2025-09-08 14:51:56 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323314_40470e79 | MODEL: gemini-1.5-pro | TOKENS: 2318→1 | COST: $0.002903 | SESSION_TOTAL: $0.002913
+2025-09-08 14:51:56 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323314_40470e79 | Input: 2318 tokens ($0.002898) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:51:56 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:51:56 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:52:00 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:52:00 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323320_1d7a3330 | Input tokens (estimated): 2271
+2025-09-08 14:52:02 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323320_1d7a3330 | MODEL: gemini-1.5-pro | TOKENS: 2271→1 | COST: $0.002844 | SESSION_TOTAL: $0.005757
+2025-09-08 14:52:02 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323320_1d7a3330 | Input: 2271 tokens ($0.002839) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:52:02 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:52:02 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:53:45 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:53:52 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:53:52 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323432_8eb9d4e9 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:53:52 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323432_8eb9d4e9 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 14:56:12 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 14:56:20 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:56:20 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323580_4f93c6e2 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 14:56:20 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323580_4f93c6e2 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:56:35 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 14:56:35 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323595_c422a74a | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 14:56:35 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323595_c422a74a | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:56:35 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 14:56:35 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323595_fa734f3a | Input tokens (estimated): 2401
+2025-09-08 14:56:38 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323595_fa734f3a | MODEL: gemini-1.5-pro | TOKENS: 2401→1 | COST: $0.003006 | SESSION_TOTAL: $0.003016
+2025-09-08 14:56:38 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323595_fa734f3a | Input: 2401 tokens ($0.003001) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 14:56:38 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 14:56:38 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 15:00:50 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 15:01:30 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:01:30 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323890_e39bdf47 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 15:01:30 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323890_e39bdf47 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:01:44 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:01:44 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323904_1ee9a2b9 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 15:01:44 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323904_1ee9a2b9 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:01:44 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:01:44 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757323904_48ddfb32 | Input tokens (estimated): 2362
+2025-09-08 15:01:56 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757323904_48ddfb32 | MODEL: gemini-1.5-pro | TOKENS: 2362→1 | COST: $0.002958 | SESSION_TOTAL: $0.002968
+2025-09-08 15:01:56 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757323904_48ddfb32 | Input: 2362 tokens ($0.002953) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:01:56 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:01:56 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 15:37:09 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 15:37:25 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:25 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326045_c85dcc8a | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 15:37:25 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326045_c85dcc8a | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:34 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:34 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326054_fd5156d4 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 15:37:34 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326054_fd5156d4 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:41 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:41 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326061_df0e48d7 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000015
+2025-09-08 15:37:41 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326061_df0e48d7 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:51 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:37:51 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326071_080e5e40 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000020
+2025-09-08 15:37:51 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326071_080e5e40 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:51 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:37:51 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757326071_47207f41 | Input tokens (estimated): 2435
+2025-09-08 15:37:57 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326071_47207f41 | MODEL: gemini-1.5-pro | TOKENS: 2435→1 | COST: $0.003049 | SESSION_TOTAL: $0.003069
+2025-09-08 15:37:57 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326071_47207f41 | Input: 2435 tokens ($0.003044) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:37:57 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:37:57 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:38:02 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:38:02 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757326082_7f37ded4 | Input tokens (estimated): 2384
+2025-09-08 15:38:17 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326082_7f37ded4 | MODEL: gemini-1.5-pro | TOKENS: 2384→1 | COST: $0.002985 | SESSION_TOTAL: $0.006054
+2025-09-08 15:38:17 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326082_7f37ded4 | Input: 2384 tokens ($0.002980) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:38:17 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:38:17 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:39:55 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:39:55 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326195_806e4f22 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.006059
+2025-09-08 15:39:55 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326195_806e4f22 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:40:04 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:40:04 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757326204_d115f6bf | Input tokens (estimated): 2313
+2025-09-08 15:40:09 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326204_d115f6bf | MODEL: gemini-1.5-pro | TOKENS: 2313→1 | COST: $0.002896 | SESSION_TOTAL: $0.008955
+2025-09-08 15:40:09 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326204_d115f6bf | Input: 2313 tokens ($0.002891) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:40:09 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:40:09 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:40:14 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:40:14 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757326214_6f36e4ad | Input tokens (estimated): 2380
+2025-09-08 15:40:16 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326214_6f36e4ad | MODEL: gemini-1.5-pro | TOKENS: 2380→1 | COST: $0.002980 | SESSION_TOTAL: $0.011935
+2025-09-08 15:40:16 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326214_6f36e4ad | Input: 2380 tokens ($0.002975) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:40:16 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:40:16 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 15:41:06 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 15:41:09 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:41:09 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326269_d15bd8d1 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 15:41:09 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326269_d15bd8d1 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:41:20 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:41:20 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757326280_d5f5e348 | Input tokens (estimated): 2378
+2025-09-08 15:41:24 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326280_d5f5e348 | MODEL: gemini-1.5-pro | TOKENS: 2378→1 | COST: $0.002978 | SESSION_TOTAL: $0.002983
+2025-09-08 15:41:24 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326280_d5f5e348 | Input: 2378 tokens ($0.002973) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:41:24 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:41:24 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:41:29 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:41:29 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757326289_ab5c52b5 | Input tokens (estimated): 2490
+2025-09-08 15:41:33 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326289_ab5c52b5 | MODEL: gemini-1.5-pro | TOKENS: 2490→1 | COST: $0.003118 | SESSION_TOTAL: $0.006101
+2025-09-08 15:41:33 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326289_ab5c52b5 | Input: 2490 tokens ($0.003113) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:41:33 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:41:33 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 15:43:37 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 15:43:37 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326417_c2db040c | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.006106
+2025-09-08 15:43:37 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326417_c2db040c | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:43:50 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 15:43:50 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757326430_e422bf42 | Input tokens (estimated): 2350
+2025-09-08 15:43:56 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757326430_e422bf42 | MODEL: gemini-1.5-pro | TOKENS: 2350→1 | COST: $0.002942 | SESSION_TOTAL: $0.009048
+2025-09-08 15:43:56 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757326430_e422bf42 | Input: 2350 tokens ($0.002938) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 15:43:56 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 15:43:56 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 16:45:21 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 16:45:29 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:45:29 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330129_1b653617 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 16:45:29 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330129_1b653617 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:45:39 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:45:39 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330139_00e0df14 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 16:45:39 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330139_00e0df14 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:45:39 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:45:39 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330139_52d8f7a9 | Input tokens (estimated): 2407
+2025-09-08 16:45:41 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330139_52d8f7a9 | MODEL: gemini-1.5-pro | TOKENS: 2407→1 | COST: $0.003014 | SESSION_TOTAL: $0.003024
+2025-09-08 16:45:41 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330139_52d8f7a9 | Input: 2407 tokens ($0.003009) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:45:41 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:45:41 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:45:46 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:45:46 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330146_480bebce | Input tokens (estimated): 2444
+2025-09-08 16:45:50 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330146_480bebce | MODEL: gemini-1.5-pro | TOKENS: 2444→1 | COST: $0.003060 | SESSION_TOTAL: $0.006084
+2025-09-08 16:45:50 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330146_480bebce | Input: 2444 tokens ($0.003055) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:45:50 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:45:50 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:47:31 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:47:31 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330251_1aba11fb | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.006089
+2025-09-08 16:47:31 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330251_1aba11fb | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:36 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:47:36 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330256_c03b8b90 | Input tokens (estimated): 2346
+2025-09-08 16:47:39 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330256_c03b8b90 | MODEL: gemini-1.5-pro | TOKENS: 2346→1 | COST: $0.002938 | SESSION_TOTAL: $0.009027
+2025-09-08 16:47:39 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330256_c03b8b90 | Input: 2346 tokens ($0.002933) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:39 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:47:39 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:47:44 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:47:44 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330264_fc0bbc6d | Input tokens (estimated): 2387
+2025-09-08 16:47:50 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:47:50 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330270_deae91ce | Input tokens (estimated): 2812
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330274_9f3502eb | Input tokens (estimated): 3181
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330274_9f3502eb | MODEL: gemini-1.5-pro | TOKENS: 3181→1 | COST: $0.003981 | SESSION_TOTAL: $0.013008
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330274_9f3502eb | Input: 3181 tokens ($0.003976) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330270_deae91ce | MODEL: gemini-1.5-pro | TOKENS: 2812→1 | COST: $0.003520 | SESSION_TOTAL: $0.016528
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330270_deae91ce | Input: 2812 tokens ($0.003515) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330264_fc0bbc6d | MODEL: gemini-1.5-pro | TOKENS: 2387→1 | COST: $0.002989 | SESSION_TOTAL: $0.019517
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330264_fc0bbc6d | Input: 2387 tokens ($0.002984) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:47:54 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:47:59 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:47:59 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330279_bae03f2d | Input tokens (estimated): 2436
+2025-09-08 16:48:06 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330279_bae03f2d | MODEL: gemini-1.5-pro | TOKENS: 2436→1 | COST: $0.003050 | SESSION_TOTAL: $0.022567
+2025-09-08 16:48:06 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330279_bae03f2d | Input: 2436 tokens ($0.003045) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:48:06 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:48:06 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:48:43 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 16:48:43 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330323_86507deb | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.022572
+2025-09-08 16:48:43 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330323_86507deb | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:48:54 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:48:54 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330334_fea7d983 | Input tokens (estimated): 2431
+2025-09-08 16:48:57 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330334_fea7d983 | MODEL: gemini-1.5-pro | TOKENS: 2431→1 | COST: $0.003044 | SESSION_TOTAL: $0.025616
+2025-09-08 16:48:57 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330334_fea7d983 | Input: 2431 tokens ($0.003039) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:48:57 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:48:57 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 16:49:03 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 16:49:03 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757330343_c7ec7fff | Input tokens (estimated): 2521
+2025-09-08 16:49:07 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757330343_c7ec7fff | MODEL: gemini-1.5-pro | TOKENS: 2521→1 | COST: $0.003156 | SESSION_TOTAL: $0.028772
+2025-09-08 16:49:07 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757330343_c7ec7fff | Input: 2521 tokens ($0.003151) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 16:49:07 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 16:49:07 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 18:38:37 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 18:38:52 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:38:52 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757336932_dacd7444 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:38:52 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757336932_dacd7444 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:39:01 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:39:01 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757336941_b284e4da | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 18:39:01 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757336941_b284e4da | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:39:01 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:39:01 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757336941_3bfeaa7f | Input tokens (estimated): 2346
+2025-09-08 18:39:04 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757336941_3bfeaa7f | MODEL: gemini-1.5-pro | TOKENS: 2346→1 | COST: $0.002938 | SESSION_TOTAL: $0.002948
+2025-09-08 18:39:04 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757336941_3bfeaa7f | Input: 2346 tokens ($0.002933) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:39:04 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:39:04 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:39:09 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:39:09 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757336949_59853684 | Input tokens (estimated): 2389
+2025-09-08 18:39:13 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757336949_59853684 | MODEL: gemini-1.5-pro | TOKENS: 2389→1 | COST: $0.002991 | SESSION_TOTAL: $0.005939
+2025-09-08 18:39:13 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757336949_59853684 | Input: 2389 tokens ($0.002986) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:39:13 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:39:13 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 18:40:02 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 18:40:04 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:40:04 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337004_ca0c5a85 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:40:04 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337004_ca0c5a85 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:09 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:40:09 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337009_dfdbfcf5 | Input tokens (estimated): 2302
+2025-09-08 18:40:11 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337009_dfdbfcf5 | MODEL: gemini-1.5-pro | TOKENS: 2302→1 | COST: $0.002883 | SESSION_TOTAL: $0.002888
+2025-09-08 18:40:11 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337009_dfdbfcf5 | Input: 2302 tokens ($0.002878) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:11 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:40:11 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:40:17 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:40:17 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337017_921099df | Input tokens (estimated): 2371
+2025-09-08 18:40:20 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337017_921099df | MODEL: gemini-1.5-pro | TOKENS: 2371→1 | COST: $0.002969 | SESSION_TOTAL: $0.005857
+2025-09-08 18:40:20 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337017_921099df | Input: 2371 tokens ($0.002964) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:20 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:40:20 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:40:24 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:40:24 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337024_985a8eaa | Input tokens (estimated): 2372
+2025-09-08 18:40:26 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337024_985a8eaa | MODEL: gemini-1.5-pro | TOKENS: 2372→1 | COST: $0.002970 | SESSION_TOTAL: $0.008827
+2025-09-08 18:40:26 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337024_985a8eaa | Input: 2372 tokens ($0.002965) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:40:26 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:40:26 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 18:41:49 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 18:41:54 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:41:54 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337114_5b2a96e7 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:41:54 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337114_5b2a96e7 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:41:58 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:41:58 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337118_70845792 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 18:41:58 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337118_70845792 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:41:58 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:41:58 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337118_22a6f337 | Input tokens (estimated): 2308
+2025-09-08 18:42:07 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337118_22a6f337 | MODEL: gemini-1.5-pro | TOKENS: 2308→1 | COST: $0.002890 | SESSION_TOTAL: $0.002900
+2025-09-08 18:42:07 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337118_22a6f337 | Input: 2308 tokens ($0.002885) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:42:07 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:42:07 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:42:12 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:42:12 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337132_b9773aa2 | Input tokens (estimated): 2365
+2025-09-08 18:42:16 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337132_b9773aa2 | MODEL: gemini-1.5-pro | TOKENS: 2365→1 | COST: $0.002961 | SESSION_TOTAL: $0.005861
+2025-09-08 18:42:16 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337132_b9773aa2 | Input: 2365 tokens ($0.002956) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:42:16 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:42:16 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:42:22 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:42:22 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337142_29fd0e2b | Input tokens (estimated): 2457
+2025-09-08 18:42:33 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337142_29fd0e2b | MODEL: gemini-1.5-pro | TOKENS: 2457→1 | COST: $0.003076 | SESSION_TOTAL: $0.008937
+2025-09-08 18:42:33 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337142_29fd0e2b | Input: 2457 tokens ($0.003071) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:42:33 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:42:33 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:43:43 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:43:43 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337223_eb07010e | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.008942
+2025-09-08 18:43:43 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337223_eb07010e | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:43:49 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:43:49 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337229_de21fadd | Input tokens (estimated): 2346
+2025-09-08 18:43:53 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337229_de21fadd | MODEL: gemini-1.5-pro | TOKENS: 2346→1 | COST: $0.002938 | SESSION_TOTAL: $0.011880
+2025-09-08 18:43:53 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337229_de21fadd | Input: 2346 tokens ($0.002933) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:43:53 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:43:53 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:43:59 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:43:59 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337239_b74bda30 | Input tokens (estimated): 2470
+2025-09-08 18:44:05 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337239_b74bda30 | MODEL: gemini-1.5-pro | TOKENS: 2470→1 | COST: $0.003093 | SESSION_TOTAL: $0.014973
+2025-09-08 18:44:05 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337239_b74bda30 | Input: 2470 tokens ($0.003088) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:44:05 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:44:05 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:44:11 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:44:11 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337251_e4291000 | Input tokens (estimated): 2367
+2025-09-08 18:44:20 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337251_e4291000 | MODEL: gemini-1.5-pro | TOKENS: 2367→1 | COST: $0.002964 | SESSION_TOTAL: $0.017937
+2025-09-08 18:44:20 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337251_e4291000 | Input: 2367 tokens ($0.002959) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:44:20 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:44:20 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:45:58 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:45:58 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337358_716db9fe | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.017942
+2025-09-08 18:45:58 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337358_716db9fe | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:46:08 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:46:08 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337368_8fd8b29a | Input tokens (estimated): 2380
+2025-09-08 18:46:10 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337368_8fd8b29a | MODEL: gemini-1.5-pro | TOKENS: 2380→1 | COST: $0.002980 | SESSION_TOTAL: $0.020922
+2025-09-08 18:46:10 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337368_8fd8b29a | Input: 2380 tokens ($0.002975) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:46:10 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:46:10 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:46:16 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:46:16 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337376_82769882 | Input tokens (estimated): 2380
+2025-09-08 18:46:19 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337376_82769882 | MODEL: gemini-1.5-pro | TOKENS: 2380→1 | COST: $0.002980 | SESSION_TOTAL: $0.023902
+2025-09-08 18:46:19 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337376_82769882 | Input: 2380 tokens ($0.002975) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:46:19 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:46:19 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 18:46:54 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 18:46:59 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:46:59 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337419_d337d4eb | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:46:59 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337419_d337d4eb | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:05 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:47:05 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337425_fb645977 | Input tokens (estimated): 2331
+2025-09-08 18:47:11 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337425_fb645977 | MODEL: gemini-1.5-pro | TOKENS: 2331→1 | COST: $0.002919 | SESSION_TOTAL: $0.002924
+2025-09-08 18:47:11 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337425_fb645977 | Input: 2331 tokens ($0.002914) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:11 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:47:11 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:47:17 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:47:17 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337437_7df5c918 | Input tokens (estimated): 2383
+2025-09-08 18:47:23 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337437_7df5c918 | MODEL: gemini-1.5-pro | TOKENS: 2383→1 | COST: $0.002984 | SESSION_TOTAL: $0.005908
+2025-09-08 18:47:23 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337437_7df5c918 | Input: 2383 tokens ($0.002979) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:23 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:47:23 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:47:29 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:47:29 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337449_e3432570 | Input tokens (estimated): 2418
+2025-09-08 18:47:31 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337449_e3432570 | MODEL: gemini-1.5-pro | TOKENS: 2418→1 | COST: $0.003028 | SESSION_TOTAL: $0.008936
+2025-09-08 18:47:31 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337449_e3432570 | Input: 2418 tokens ($0.003023) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:47:31 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:47:31 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 18:48:30 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 18:48:36 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:48:36 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337516_94a6cd4c | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:48:36 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337516_94a6cd4c | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:48:40 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:48:40 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337520_842dae3c | Input tokens (estimated): 2282
+2025-09-08 18:48:41 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337520_842dae3c | MODEL: gemini-1.5-pro | TOKENS: 2282→1 | COST: $0.002857 | SESSION_TOTAL: $0.002862
+2025-09-08 18:48:41 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337520_842dae3c | Input: 2282 tokens ($0.002853) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:48:41 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:48:41 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:48:45 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:48:45 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337525_aaa8f452 | Input tokens (estimated): 2313
+2025-09-08 18:48:46 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337525_aaa8f452 | MODEL: gemini-1.5-pro | TOKENS: 2313→1 | COST: $0.002896 | SESSION_TOTAL: $0.005758
+2025-09-08 18:48:46 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337525_aaa8f452 | Input: 2313 tokens ($0.002891) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:48:46 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:48:46 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:48:50 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:48:50 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337530_55c3abaa | Input tokens (estimated): 2387
+2025-09-08 18:48:55 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337530_55c3abaa | MODEL: gemini-1.5-pro | TOKENS: 2387→1 | COST: $0.002989 | SESSION_TOTAL: $0.008747
+2025-09-08 18:48:55 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337530_55c3abaa | Input: 2387 tokens ($0.002984) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:48:55 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:48:55 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-08 18:50:15 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-08 18:50:21 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:50:21 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337621_ac6edb08 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-08 18:50:21 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337621_ac6edb08 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:30 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-08 18:50:30 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337630_22326be0 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-08 18:50:30 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337630_22326be0 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:30 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:50:30 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337630_265f760c | Input tokens (estimated): 2442
+2025-09-08 18:50:32 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337630_265f760c | MODEL: gemini-1.5-pro | TOKENS: 2442→1 | COST: $0.003057 | SESSION_TOTAL: $0.003067
+2025-09-08 18:50:32 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337630_265f760c | Input: 2442 tokens ($0.003053) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:32 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:50:32 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-08 18:50:37 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-08 18:50:37 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757337637_638dd120 | Input tokens (estimated): 2407
+2025-09-08 18:50:49 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757337637_638dd120 | MODEL: gemini-1.5-pro | TOKENS: 2407→1 | COST: $0.003014 | SESSION_TOTAL: $0.006081
+2025-09-08 18:50:49 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757337637_638dd120 | Input: 2407 tokens ($0.003009) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-08 18:50:49 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-08 18:50:49 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent logger initialized
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | RemoteA2aAgent configured for remediation_agent at 127.0.0.1:8003
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Cost tracker initialized for diagnosis_agent
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Pure LLM Camera Remediation Planning Agent created
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Model: gemini-1.5-pro
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Tools available: 0 (pure LLM reasoning)
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | A2A Sub-agents: 1 (remediation_agent) - ADK managed
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Input schema: defined for camera analysis reports
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Description: Minimal remediation planning - actions only, no diagnosis
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Diagnosis Agent ready on 127.0.0.1:8001
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Starting Diagnosis A2A Server...
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Host: 127.0.0.1
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Port: 8001
+2025-09-09 10:58:03 | INFO     | DIAGNOSIS_AGENT | Agent Card URL: http://127.0.0.1:8001/.well-known/agent-card.json
+2025-09-09 10:58:08 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-09 10:58:08 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757395688_b5130ae8 | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000005
+2025-09-09 10:58:08 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757395688_b5130ae8 | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:22 | INFO     | DIAGNOSIS_AGENT | HTTP GET /.well-known/agent-card.json
+2025-09-09 10:58:22 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757395702_0dfa12de | MODEL: gemini-1.5-pro | TOKENS: 0→1 | COST: $0.000005 | SESSION_TOTAL: $0.000010
+2025-09-09 10:58:22 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757395702_0dfa12de | Input: 0 tokens ($0.000000) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:22 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-09 10:58:22 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757395702_5a968017 | Input tokens (estimated): 2428
+2025-09-09 10:58:44 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-09 10:58:44 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757395724_8ff77feb | Input tokens (estimated): 3016
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757395724_8ff77feb | MODEL: gemini-1.5-pro | TOKENS: 3016→1 | COST: $0.003775 | SESSION_TOTAL: $0.003785
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757395724_8ff77feb | Input: 3016 tokens ($0.003770) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757395702_5a968017 | MODEL: gemini-1.5-pro | TOKENS: 2428→1 | COST: $0.003040 | SESSION_TOTAL: $0.006825
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757395702_5a968017 | Input: 2428 tokens ($0.003035) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-09 10:58:56 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-09 10:59:06 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-09 10:59:06 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757395746_9444a651 | Input tokens (estimated): 2371
+2025-09-09 10:59:29 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-09 10:59:29 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757395769_e3e35343 | Input tokens (estimated): 3737
+2025-09-09 10:59:42 | INFO     | DIAGNOSIS_AGENT | HTTP POST /
+2025-09-09 10:59:42 | INFO     | DIAGNOSIS_AGENT | COST_START | Transaction: diagnosis_agent_1757395782_14ef0a6f | Input tokens (estimated): 4997
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757395782_14ef0a6f | MODEL: gemini-1.5-pro | TOKENS: 4997→1 | COST: $0.006251 | SESSION_TOTAL: $0.013076
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757395782_14ef0a6f | Input: 4997 tokens ($0.006246) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757395769_e3e35343 | MODEL: gemini-1.5-pro | TOKENS: 3737→1 | COST: $0.004676 | SESSION_TOTAL: $0.017752
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757395769_e3e35343 | Input: 3737 tokens ($0.004671) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | COST_TRACKING | diagnosis_agent | TXN: diagnosis_agent_1757395746_9444a651 | MODEL: gemini-1.5-pro | TOKENS: 2371→1 | COST: $0.002969 | SESSION_TOTAL: $0.020721
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | COST_BREAKDOWN | diagnosis_agent_1757395746_9444a651 | Input: 2371 tokens ($0.002964) | Output: 1 tokens ($0.000005) | Rate: $0.001250/1K in, $0.005000/1K out
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | Remediation planning completed - minimal actions generated
+2025-09-09 10:59:49 | INFO     | DIAGNOSIS_AGENT | A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent

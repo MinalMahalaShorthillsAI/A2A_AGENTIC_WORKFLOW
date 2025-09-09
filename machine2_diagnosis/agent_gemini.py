@@ -6,7 +6,6 @@ from google.adk.a2a.utils.agent_to_a2a import to_a2a
 from google.adk.agents.remote_a2a_agent import RemoteA2aAgent 
 from pydantic import BaseModel, Field  # For input/output schemas
 from typing import Optional, Literal, List
-from tools import diagnosis_tools, get_tool_call_counter, reset_tool_call_counter
 from logger_config import logger
 from cost_tracker import get_cost_tracker, estimate_tokens
 from starlette.responses import JSONResponse
@@ -40,43 +39,24 @@ def create_diagnosis_agent():
         )
         # Define input schema using Pydantic BaseModel
         class DiagnosisInput(BaseModel):
-            """Input schema for multi-schema diagnostic analysis (IoT + Camera)"""
-            anomaly_details: str = Field(description="Comprehensive analysis report from Log Analysis Agent containing device metrics or equipment specs")
-            device_id: Optional[str] = Field(description="Device ID or Equipment Model identifier")
-            schema_type: Optional[Literal["IoT", "Camera", "Unknown"]] = Field(
-                description="Detected schema type from the analysis report"
-            )
+            """Input schema for camera diagnostic analysis"""
+            anomaly_details: str = Field(description="Comprehensive analysis report from Log Analysis Agent containing camera analysis")
+            camera_model: Optional[str] = Field(description="Camera model identifier")
             initial_severity: Optional[Literal["LOW", "MEDIUM", "HIGH", "CRITICAL"]] = Field(
                 description="Initial severity assessment from Log Analysis Agent"
             )
-            source_context: Optional[str] = Field(description="Additional context about data source and processing")
+            source_context: Optional[str] = Field(description="Additional context about data source and analysis")
         
-        # INDEPENDENT TOOL EXECUTION INSTRUCTIONS
+        # PURE LLM REMEDIATION INSTRUCTIONS
         enhanced_instruction = """
-        You receive diagnostic reports from Machine 1 (log analysis agent).
-        
-        PROCESS:
-        1. Identify device type (IoT or Camera) from the report
-        2. Call ALL tools independently with the SAME original report:
-           - For IoT: diagnose_iot_device(report)
-           - analyze_root_cause(report)
-           - assess_severity_level(report)
-           - generate_remediation_plan(report)
+You are a camera remediation planning agent that receives analysis reports from Machine 1.
 
-           - For Camera: diagnose_camera_equipment(report)  
-           - analyze_root_cause(report)
-           - assess_severity_level(report)
-           - generate_remediation_plan(report)
+- Receive camera analysis reports from Machine 1
+- Extract problems from the report
+- Generate only the remediation actions that really are the problems of the camera.
+- Forward to sub-agent remediation_agent through A2A call immediately.
 
-        3. Create comprehensive diagnosis combining all tool results
-        4. Forward all the requests to remediation_agent sub-agent (A2A call)
-        5. Create a report based upon the all the tools results and forward to remediation_agent sub-agent (A2A call)
-        
-        CRITICAL: All tools work independently - pass the SAME original report to each tool.
-        
-        AVAILABLE TOOLS: diagnose_iot_device, diagnose_camera_equipment, analyze_root_cause, assess_severity_level, generate_remediation_plan
-        AVAILABLE SUB-AGENTS: remediation_agent (for A2A forwarding)
-        """
+Then 100 percent forward to remediation_agent sub-agent."""
 
         remediation_remote_agent = RemoteA2aAgent(
             name="remediation_agent",
@@ -89,26 +69,25 @@ def create_diagnosis_agent():
         cost_tracker = get_cost_tracker("diagnosis_agent", logger)
         logger.info("Cost tracker initialized for diagnosis_agent")
         
-        # Create LlmAgent with enhanced data-driven capabilities
+        # Create LlmAgent with pure intelligence capabilities
         agent = LlmAgent(
             name="diagnosis_agent",
-            description="Expert intelligent diagnosis agent with built-in orchestration and data-driven analysis. Intelligently selects and executes appropriate diagnostic tools based on report content analysis. Performs threshold-based IoT device diagnostics and Camera equipment analysis with metric extraction from LOG REFERENCE DATA sections.",
+            description="Pure LLM camera remediation agent - generates action plans, no tools, pure reasoning",
             model=model,
             instruction=enhanced_instruction,
-            tools=diagnosis_tools,
+            tools=[],  # No tools - pure LLM reasoning
             input_schema=DiagnosisInput,
             sub_agents=[remediation_remote_agent]
         )
         
-        # Function call logging is built into each tool function
+        # Pure LLM agent - no tool functions
         
-        logger.info("Enhanced Multi-Schema Diagnosis LlmAgent created following ADK patterns")
+        logger.info("Pure LLM Camera Remediation Planning Agent created")
         logger.info(f"Model: gemini-1.5-pro")
-        logger.info(f"Tools available: {len(diagnosis_tools)} (IoT + Camera diagnostics)")
-        logger.info(f"Tool names: {[tool.__name__ for tool in diagnosis_tools]}")
+        logger.info(f"Tools available: 0 (pure LLM reasoning)")
         logger.info(f"A2A Sub-agents: 1 (remediation_agent) - ADK managed")
-        logger.info(f"Input schema: defined for multi-schema diagnosis requests")
-        logger.info(f"Description: Expert multi-schema diagnosis with intelligent tool selection...")
+        logger.info(f"Input schema: defined for camera analysis reports")
+        logger.info(f"Description: Minimal remediation planning - actions only, no diagnosis")
         
         return agent
         
@@ -122,51 +101,21 @@ async def get_corrected_diagnosis_agent_card(request):
         "capabilities": {},
         "defaultInputModes": ["text/plain"],
         "defaultOutputModes": ["text/plain"],
-        "description": "Expert intelligent diagnosis agent with built-in orchestration for IoT devices and Camera equipment",
+        "description": "Camera remediation planning agent - minimal actions only, forwards to Machine 3",
         "name": "diagnosis_agent",
         "preferredTransport": "JSONRPC",
         "protocolVersion": "0.3.0",
         "skills": [
             {
-                "description": "Intelligent LLM diagnosis agent with built-in orchestration and metric-based analysis",
+                "description": "Minimal camera remediation planning - generates actions and forwards to Machine 3",
                 "id": "diagnosis_agent",
                 "name": "model",
-                "tags": ["llm", "data-driven", "metrics", "thresholds"]
-            },
-            {
-                "description": "Enhanced IoT device diagnostics - extracts and analyzes numerical metrics (CPU%, Memory%, Latency ms, Error counts)",
-                "id": "diagnosis_agent-diagnose_iot_device",
-                "name": "diagnose_iot_device",
-                "tags": ["llm", "tools", "iot", "metrics", "thresholds"]
-            },
-            {
-                "description": "Enhanced camera equipment analysis - evaluates specs with numerical precision (Resolution, Weight, Price)",
-                "id": "diagnosis_agent-diagnose_camera_equipment", 
-                "name": "diagnose_camera_equipment",
-                "tags": ["llm", "tools", "camera", "specs", "analysis"]
-            },
-            {
-                "description": "Metric-based root cause analysis - identifies specific causes using actual threshold values",
-                "id": "diagnosis_agent-analyze_root_cause",
-                "name": "analyze_root_cause", 
-                "tags": ["llm", "tools", "root-cause", "metrics"]
-            },
-            {
-                "description": "Data-driven remediation planning - provides actionable steps based on specific metric thresholds",
-                "id": "diagnosis_agent-generate_remediation_plan",
-                "name": "generate_remediation_plan",
-                "tags": ["llm", "tools", "remediation", "actionable", "thresholds"]
-            },
-            {
-                "description": "Enhanced severity assessment - uses actual metric values for precise priority evaluation",
-                "id": "diagnosis_agent-assess_severity_level",
-                "name": "assess_severity_level",
-                "tags": ["llm", "tools", "severity", "metrics", "precision"]
+                "tags": ["llm", "camera", "planning", "minimal", "a2a-forwarder"]
             }
         ],
         "supportsAuthenticatedExtendedCard": False,
         "url": f"http://{MACHINE2_IP}:{MACHINE2_PORT}",  
-        "version": "2.1.0"
+        "version": "3.0.0"
     }
     
     return JSONResponse(content=agent_card)
@@ -189,14 +138,10 @@ def create_diagnosis_a2a_app():
         # Basic logging
         logger.info(f"HTTP {request.method} {request.url.path}")
         
-        # Reset counter before request
-        reset_tool_call_counter()
-        
         # Cost tracking - capture request data
         transaction_id = cost_tracker.generate_transaction_id()
         request_body = None
         estimated_input_tokens = 0
-        tool_count = 0  # Initialize for cost tracking
         
         if request.method == "POST":
             try:
@@ -213,9 +158,6 @@ def create_diagnosis_a2a_app():
         
         # Process request
         response = await call_next(request)
-        
-        # Check tool execution and data flow
-        tool_count = get_tool_call_counter()
         
         # Cost tracking - estimate output tokens and log cost
         try:
@@ -236,25 +178,18 @@ def create_diagnosis_a2a_app():
                 output_tokens=estimated_output_tokens,
                 request_type="a2a_diagnosis",
                 additional_context={
-                    "tool_calls": tool_count,
                     "request_path": str(request.url.path),
-                    "response_size": response_size
+                    "response_size": response_size,
+                    "analysis_type": "pure_llm_diagnosis"
                 }
             )
         except Exception as e:
             logger.warning(f"Cost tracking error: {e}")
         
-        # Tool execution summary (only for POST requests)
+        # Pure LLM remediation planning summary (only for POST requests)
         if request.method == "POST":
-            if tool_count >= 4:
-                logger.info(f"All diagnostic tools called: {tool_count}")
-                logger.info(f"REMEDIATION REPORT: Should be forwarded to Machine 3")
-                logger.info(f"DATA FLOW CHECK: Review logs above for any data loss warnings")
-            elif tool_count >= 3:
-                logger.warning(f"Partial execution: {tool_count} tools called - missing remediation_agent call")
-            elif tool_count > 0:
-                logger.warning(f"Partial execution: Only {tool_count} tools called - check LLM instructions")
-            # Only log error for POST requests with 0 tools (GET requests are expected to have 0 tools)
+            logger.info(f"Remediation planning completed - minimal actions generated")
+            logger.info(f"A2A FORWARDING: Plan should be sent to Machine 3 via remediation_agent")
         
         return response
     
